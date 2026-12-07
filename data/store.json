@@ -1,0 +1,1617 @@
+{
+    "settings":  {
+                     "storeName":  "WIN STORE",
+                     "storeNameAr":  "وين ستور",
+                     "currency":  "LE",
+                     "currencyCode":  "EGP",
+                     "announcementText":  "WIN STORE · BLANK SEASON 27 JUST BEGUN · 480GSM HEAVYWEIGHT ESSENTIALS · FREE SHIPPING OVER LE 2,000",
+                     "heroSubtitle":  "WIN STORE ATELIER · WINTER 27",
+                     "heroTitle":  "MADE TO BE YOURS",
+                     "heroCtaText":  "SHOP NOW",
+                     "heroCtaLink":  "#/collections/winter-27",
+                     "heroRatingText":  "Loved by 20,000+ customers",
+                     "heroRatingScore":  "4.8",
+                     "heroImage":  "images/hero-lookbook.jpg",
+                     "contactPhone":  "",
+                     "contactEmail":  "support@winstore.eg",
+                     "contactAddress":  "",
+                     "instagramHandle":  "@winstore.eg",
+                     "shippingTimeShort":  "SHIPPING TAKES FROM 2 TO 6 WORKING DAYS",
+                     "shippingPolicy":  "يتم الشحن خلال 3 إلى 5 أيام عمل، ويتم التواصل معكم هاتفياً لتأكيد الطلب قبل الشحن.\nShipping takes place within 3 to 5 business days, and you will be contacted by phone to confirm the order before shipping.",
+                     "returnsPolicy":  "معاك 14 يوم من يوم استلام الطلب لو حابب ترجّع القطعة. خلال الفترة دي تقدر تشوفها براحتك وتتأكد إنها مناسبة ليك، وبعد انتهاء الـ 14 يوم للأسف مش هنقدر نقبل أي طلب استرجاع.\nلازم القطعة تكون بنفس حالتها الأصلية: مش ملبوسة ولا مستخدمة، عليها كل التيكيتات، وفي تغليفها الأصلي.\nبيتم دفع مصاريف الشحن مرة أخرى في حالة الاستبدال أو الاسترجاع.\nطلبات الاسترجاع بتتقدّم من خلال حسابنا على إنستجرام فقط.",
+                     "shippingFee":  75,
+                     "freeShippingAbove":  2000,
+                     "adminPin":  "",
+                     "logoUrl":  "images/winstore-logo.png",
+                     "instaPayPhone":  "01011977304"
+                 },
+    "collections":  [
+                        {
+                            "id":  "best-seller",
+                            "slug":  "best-seller",
+                            "name":  "BEST SELLER",
+                            "description":  "Our highest-demand heavyweight streetwear blanks.",
+                            "showInTabs":  true,
+                            "showInCarousel":  false,
+                            "image":  "images/cat-hoodies.png",
+                            "sortOrder":  1
+                        },
+                        {
+                            "id":  "full-sets",
+                            "slug":  "full-sets",
+                            "name":  "FULL SETS",
+                            "description":  "Matched heavyweight hoodie and wide-leg sweatpants sets.",
+                            "showInTabs":  false,
+                            "showInCarousel":  true,
+                            "image":  "images/cat-full-sets.png",
+                            "sortOrder":  2
+                        },
+                        {
+                            "id":  "hoodies",
+                            "slug":  "hoodies",
+                            "name":  "HOODIES",
+                            "description":  "480GSM heavyweight brushed fleece hoodies.",
+                            "showInTabs":  false,
+                            "showInCarousel":  true,
+                            "image":  "images/cat-hoodies.png",
+                            "sortOrder":  3
+                        },
+                        {
+                            "id":  "crewnecks",
+                            "slug":  "crewnecks",
+                            "name":  "CREWNECKS",
+                            "description":  "Boxy and oversized drop-shoulder crewnecks.",
+                            "showInTabs":  false,
+                            "showInCarousel":  true,
+                            "image":  "images/cat-crewnecks.png",
+                            "sortOrder":  4
+                        },
+                        {
+                            "id":  "sweat-pants",
+                            "slug":  "sweat-pants",
+                            "name":  "SWEAT PANTS",
+                            "description":  "Relaxed wide-leg fleece sweatpants.",
+                            "showInTabs":  false,
+                            "showInCarousel":  true,
+                            "image":  "images/cat-sweatpants.png",
+                            "sortOrder":  5
+                        },
+                        {
+                            "id":  "printed-shirts",
+                            "slug":  "printed-shirts",
+                            "name":  "PRINTED SHIRTS",
+                            "description":  "Limited edition screen-printed graphic streetwear tees.",
+                            "showInTabs":  true,
+                            "showInCarousel":  false,
+                            "image":  "images/prod-keep-growing.png",
+                            "sortOrder":  7
+                        },
+                        {
+                            "id":  "winter-27",
+                            "slug":  "winter-27",
+                            "name":  "WINTER 27",
+                            "description":  "Blank Season Winter 27 heavyweight fleece capsule.",
+                            "showInTabs":  false,
+                            "showInCarousel":  false,
+                            "image":  "images/cat-hoodies.png",
+                            "sortOrder":  8
+                        }
+                    ],
+    "products":  [
+                     {
+                         "id":  "prod-1",
+                         "slug":  "oversized-hoodie",
+                         "name":  "OVERSIZED HOODIE",
+                         "price":  700,
+                         "compareAtPrice":  null,
+                         "badge":  "",
+                         "stock":  42,
+                         "lowStockThreshold":  8,
+                         "collections":  [
+                                             "best-seller",
+                                             "hoodies",
+                                             "winter-27"
+                                         ],
+                         "description":  "Crafted from 480GSM 100% combed Egyptian cotton fleece. Features a structured double-lined hood, dropped shoulders, and relaxed boxy drape.",
+                         "fitGuide":  "Male: 187 cm | Size: L — Female: 160 cm | Size: M",
+                         "sizes":  [
+                                       "M",
+                                       "L",
+                                       "XL",
+                                       "2XL"
+                                   ],
+                         "colors":  [
+                                        {
+                                            "name":  "Burgundy",
+                                            "hex":  "#4D111D",
+                                            "image":  "images/variants/prod-1-burgundy.jpg"
+                                        },
+                                        {
+                                            "name":  "Black",
+                                            "hex":  "#111111",
+                                            "image":  "images/variants/prod-1-black.jpg"
+                                        },
+                                        {
+                                            "name":  "White",
+                                            "hex":  "#F4F4F0",
+                                            "image":  "images/variants/prod-1-white.jpg"
+                                        },
+                                        {
+                                            "name":  "Dark Grey",
+                                            "hex":  "#3A3A3C",
+                                            "image":  "images/variants/prod-1-dark-grey.jpg"
+                                        },
+                                        {
+                                            "name":  "Brown",
+                                            "hex":  "#4B3429",
+                                            "image":  "images/variants/prod-1-brown.jpg"
+                                        },
+                                        {
+                                            "name":  "Beige",
+                                            "hex":  "#D6C6B2",
+                                            "image":  "images/variants/prod-1-beige.jpg"
+                                        },
+                                        {
+                                            "name":  "Dark Green",
+                                            "hex":  "#1E3529",
+                                            "image":  "images/variants/prod-1-dark-green.jpg"
+                                        },
+                                        {
+                                            "name":  "Navy",
+                                            "hex":  "#162038",
+                                            "image":  "images/variants/prod-1-navy.jpg"
+                                        },
+                                        {
+                                            "name":  "Blue",
+                                            "hex":  "#1847B8",
+                                            "image":  "images/variants/prod-1-blue.jpg"
+                                        },
+                                        {
+                                            "name":  "Baby Blue",
+                                            "hex":  "#8EBBE0",
+                                            "image":  "images/variants/prod-1-baby-blue.jpg"
+                                        },
+                                        {
+                                            "name":  "Cyan",
+                                            "hex":  "#2596BE",
+                                            "image":  "images/variants/prod-1-cyan.jpg"
+                                        },
+                                        {
+                                            "name":  "Green",
+                                            "hex":  "#2E7D4F",
+                                            "image":  "images/variants/prod-1-green.jpg"
+                                        },
+                                        {
+                                            "name":  "Grey",
+                                            "hex":  "#7A7A7C",
+                                            "image":  "images/variants/prod-1-grey.jpg"
+                                        },
+                                        {
+                                            "name":  "Light Grey",
+                                            "hex":  "#C4C4C6",
+                                            "image":  "images/variants/prod-1-light-grey.jpg"
+                                        },
+                                        {
+                                            "name":  "Silver",
+                                            "hex":  "#D8DADF",
+                                            "image":  "images/variants/prod-1-silver.jpg"
+                                        },
+                                        {
+                                            "name":  "Light Brown",
+                                            "hex":  "#9E7E67",
+                                            "image":  "images/variants/prod-1-light-brown.jpg"
+                                        },
+                                        {
+                                            "name":  "Pink",
+                                            "hex":  "#EABEC7",
+                                            "image":  "images/variants/prod-1-pink.jpg"
+                                        },
+                                        {
+                                            "name":  "Fuchsia",
+                                            "hex":  "#C21E70",
+                                            "image":  "images/variants/prod-1-fuchsia.jpg"
+                                        },
+                                        {
+                                            "name":  "Red",
+                                            "hex":  "#C41E24",
+                                            "image":  "images/variants/prod-1-red.jpg"
+                                        },
+                                        {
+                                            "name":  "Dark Red",
+                                            "hex":  "#7A131A",
+                                            "image":  "images/variants/prod-1-dark-red.jpg"
+                                        },
+                                        {
+                                            "name":  "Orange",
+                                            "hex":  "#D96B27",
+                                            "image":  "images/variants/prod-1-orange.jpg"
+                                        }
+                                    ],
+                         "images":  [
+                                        "images/variants/prod-1-burgundy.jpg",
+                                        "images/variants/prod-1-black.jpg",
+                                        "images/variants/prod-1-white.jpg",
+                                        "images/variants/prod-1-dark-grey.jpg",
+                                        "images/variants/prod-1-brown.jpg",
+                                        "images/variants/prod-1-beige.jpg",
+                                        "images/variants/prod-1-dark-green.jpg",
+                                        "images/variants/prod-1-navy.jpg",
+                                        "images/variants/prod-1-blue.jpg",
+                                        "images/variants/prod-1-baby-blue.jpg",
+                                        "images/variants/prod-1-cyan.jpg",
+                                        "images/variants/prod-1-green.jpg",
+                                        "images/variants/prod-1-grey.jpg",
+                                        "images/variants/prod-1-light-grey.jpg",
+                                        "images/variants/prod-1-silver.jpg",
+                                        "images/variants/prod-1-light-brown.jpg",
+                                        "images/variants/prod-1-pink.jpg",
+                                        "images/variants/prod-1-fuchsia.jpg",
+                                        "images/variants/prod-1-red.jpg",
+                                        "images/variants/prod-1-dark-red.jpg",
+                                        "images/variants/prod-1-orange.jpg"
+                                    ],
+                         "sizeChart":  [
+                                           {
+                                               "size":  "M",
+                                               "chest":  "60 cm",
+                                               "length":  "72 cm"
+                                           },
+                                           {
+                                               "size":  "L",
+                                               "chest":  "62 cm",
+                                               "length":  "74 cm"
+                                           },
+                                           {
+                                               "size":  "XL",
+                                               "chest":  "64 cm",
+                                               "length":  "75 cm"
+                                           },
+                                           {
+                                               "size":  "2XL",
+                                               "chest":  "66 cm",
+                                               "length":  "78 cm"
+                                           }
+                                       ],
+                         "sizeChartImage":  "images/size-charts/sc-oversized-hoodie.jpg"
+                     },
+                     {
+                         "id":  "prod-2",
+                         "slug":  "oversized-crewneck",
+                         "name":  "OVERSIZED CREWNECK",
+                         "price":  650,
+                         "compareAtPrice":  null,
+                         "badge":  "",
+                         "stock":  28,
+                         "lowStockThreshold":  6,
+                         "collections":  [
+                                             "best-seller",
+                                             "crewnecks",
+                                             "winter-27"
+                                         ],
+                         "description":  "Heavyweight 460GSM brushed fleece crewneck with ribbed collar, cuffs, and relaxed oversized silhouette.",
+                         "fitGuide":  "Male: 185 cm | Size: L — Female: 164 cm | Size: M",
+                         "sizes":  [
+                                       "M",
+                                       "L",
+                                       "XL",
+                                       "2XL"
+                                   ],
+                         "colors":  [
+                                        {
+                                            "name":  "White",
+                                            "hex":  "#F4F4F0",
+                                            "image":  "images/variants/prod-2-white.jpg"
+                                        },
+                                        {
+                                            "name":  "Black",
+                                            "hex":  "#111111",
+                                            "image":  "images/variants/prod-2-black.jpg"
+                                        },
+                                        {
+                                            "name":  "Burgundy",
+                                            "hex":  "#4D111D",
+                                            "image":  "images/variants/prod-2-burgundy.jpg"
+                                        },
+                                        {
+                                            "name":  "Dark Green",
+                                            "hex":  "#1E3529",
+                                            "image":  "images/variants/prod-2-dark-green.jpg"
+                                        },
+                                        {
+                                            "name":  "Brown",
+                                            "hex":  "#4B3429",
+                                            "image":  "images/variants/prod-2-brown.jpg"
+                                        },
+                                        {
+                                            "name":  "Grey",
+                                            "hex":  "#7A7A7C",
+                                            "image":  "images/variants/prod-2-grey.jpg"
+                                        },
+                                        {
+                                            "name":  "Light Grey",
+                                            "hex":  "#C4C4C6",
+                                            "image":  "images/variants/prod-2-light-grey.jpg"
+                                        }
+                                    ],
+                         "images":  [
+                                        "images/variants/prod-2-white.jpg",
+                                        "images/variants/prod-2-black.jpg",
+                                        "images/variants/prod-2-burgundy.jpg",
+                                        "images/variants/prod-2-dark-green.jpg",
+                                        "images/variants/prod-2-brown.jpg",
+                                        "images/variants/prod-2-grey.jpg",
+                                        "images/variants/prod-2-light-grey.jpg"
+                                    ],
+                         "sizeChart":  [
+                                           {
+                                               "size":  "M",
+                                               "chest":  "60 cm",
+                                               "length":  "71 cm"
+                                           },
+                                           {
+                                               "size":  "L",
+                                               "chest":  "62 cm",
+                                               "length":  "73 cm"
+                                           },
+                                           {
+                                               "size":  "XL",
+                                               "chest":  "64 cm",
+                                               "length":  "75 cm"
+                                           },
+                                           {
+                                               "size":  "2XL",
+                                               "chest":  "66 cm",
+                                               "length":  "77 cm"
+                                           }
+                                       ],
+                         "sizeChartImage":  "images/size-charts/sc-oversized-crewneck.png"
+                     },
+                     {
+                         "id":  "prod-3",
+                         "slug":  "boxfit-crewneck",
+                         "name":  "BOXFIT CREWNECK",
+                         "price":  650,
+                         "compareAtPrice":  null,
+                         "badge":  "",
+                         "stock":  5,
+                         "lowStockThreshold":  6,
+                         "collections":  [
+                                             "best-seller",
+                                             "crewnecks",
+                                             "winter-27"
+                                         ],
+                         "description":  "Cropped boxy proportions with structured heavy rib waist and clean minimalist finish.",
+                         "fitGuide":  "Male: 187 cm | Size: L — Female: 160 cm | Size: M",
+                         "sizes":  [
+                                       "M",
+                                       "L",
+                                       "XL",
+                                       "2XL"
+                                   ],
+                         "colors":  [
+                                        {
+                                            "name":  "Black",
+                                            "hex":  "#111111",
+                                            "image":  "images/variants/prod-3-black.jpg"
+                                        },
+                                        {
+                                            "name":  "White",
+                                            "hex":  "#F4F4F0",
+                                            "image":  "images/variants/prod-3-white.jpg"
+                                        },
+                                        {
+                                            "name":  "Burgundy",
+                                            "hex":  "#4D111D",
+                                            "image":  "images/variants/prod-3-burgundy.jpg"
+                                        },
+                                        {
+                                            "name":  "Grey",
+                                            "hex":  "#7A7A7C",
+                                            "image":  "images/variants/prod-3-grey.jpg"
+                                        },
+                                        {
+                                            "name":  "Light Grey",
+                                            "hex":  "#C4C4C6",
+                                            "image":  "images/variants/prod-3-light-grey.jpg"
+                                        }
+                                    ],
+                         "images":  [
+                                        "images/variants/prod-3-black.jpg",
+                                        "images/variants/prod-3-white.jpg",
+                                        "images/variants/prod-3-burgundy.jpg",
+                                        "images/variants/prod-3-grey.jpg",
+                                        "images/variants/prod-3-light-grey.jpg"
+                                    ],
+                         "sizeChart":  [
+                                           {
+                                               "size":  "M",
+                                               "chest":  "59 cm",
+                                               "length":  "66 cm"
+                                           },
+                                           {
+                                               "size":  "L",
+                                               "chest":  "61 cm",
+                                               "length":  "68 cm"
+                                           },
+                                           {
+                                               "size":  "XL",
+                                               "chest":  "63 cm",
+                                               "length":  "70 cm"
+                                           },
+                                           {
+                                               "size":  "2XL",
+                                               "chest":  "65 cm",
+                                               "length":  "72 cm"
+                                           }
+                                       ],
+                         "sizeChartImage":  "images/size-charts/sc-boxfit-crewneck.jpg"
+                     },
+                     {
+                         "id":  "prod-4",
+                         "slug":  "boxfit-hoodie",
+                         "name":  "BOXFIT HOODIE",
+                         "price":  700,
+                         "compareAtPrice":  null,
+                         "badge":  "",
+                         "stock":  19,
+                         "lowStockThreshold":  5,
+                         "collections":  [
+                                             "best-seller",
+                                             "hoodies",
+                                             "winter-27"
+                                         ],
+                         "description":  "Slightly cropped boxy silhouette built from 480GSM heavyweight fleece with double-layer hood and zero-drawstring clean look.",
+                         "fitGuide":  "Male: 187 cm | Size: L — Female: 162 cm | Size: M",
+                         "sizes":  [
+                                       "M",
+                                       "L",
+                                       "XL",
+                                       "2XL"
+                                   ],
+                         "colors":  [
+                                        {
+                                            "name":  "Black",
+                                            "hex":  "#111111",
+                                            "image":  "images/variants/prod-4-black.jpg"
+                                        },
+                                        {
+                                            "name":  "Burgundy",
+                                            "hex":  "#4D111D",
+                                            "image":  "images/variants/prod-4-burgundy.jpg"
+                                        },
+                                        {
+                                            "name":  "Navy",
+                                            "hex":  "#162038",
+                                            "image":  "images/variants/prod-4-navy.png"
+                                        },
+                                        {
+                                            "name":  "Brown",
+                                            "hex":  "#4B3429",
+                                            "image":  "images/variants/prod-4-brown.jpg"
+                                        },
+                                        {
+                                            "name":  "Grey",
+                                            "hex":  "#7A7A7C",
+                                            "image":  "images/variants/prod-4-grey.jpg"
+                                        },
+                                        {
+                                            "name":  "Light Grey",
+                                            "hex":  "#C4C4C6",
+                                            "image":  "images/variants/prod-4-light-grey.jpg"
+                                        },
+                                        {
+                                            "name":  "White",
+                                            "hex":  "#F4F4F0",
+                                            "image":  "images/variants/prod-4-white.jpg"
+                                        },
+                                        {
+                                            "name":  "Pink",
+                                            "hex":  "#EABEC7",
+                                            "image":  "images/variants/prod-4-pink.jpg"
+                                        },
+                                        {
+                                            "name":  "Red",
+                                            "hex":  "#C41E24",
+                                            "image":  "images/variants/prod-4-red.png"
+                                        }
+                                    ],
+                         "images":  [
+                                        "images/variants/prod-4-black.jpg",
+                                        "images/variants/prod-4-burgundy.jpg",
+                                        "images/variants/prod-4-navy.png",
+                                        "images/variants/prod-4-brown.jpg",
+                                        "images/variants/prod-4-grey.jpg",
+                                        "images/variants/prod-4-light-grey.jpg",
+                                        "images/variants/prod-4-white.jpg",
+                                        "images/variants/prod-4-pink.jpg",
+                                        "images/variants/prod-4-red.png"
+                                    ],
+                         "sizeChart":  [
+                                           {
+                                               "size":  "M",
+                                               "chest":  "59 cm",
+                                               "length":  "66 cm"
+                                           },
+                                           {
+                                               "size":  "L",
+                                               "chest":  "61 cm",
+                                               "length":  "68 cm"
+                                           },
+                                           {
+                                               "size":  "XL",
+                                               "chest":  "63 cm",
+                                               "length":  "70 cm"
+                                           },
+                                           {
+                                               "size":  "2XL",
+                                               "chest":  "65 cm",
+                                               "length":  "72 cm"
+                                           }
+                                       ],
+                         "sizeChartImage":  "images/size-charts/sc-boxfit-hoodie.png"
+                     },
+                     {
+                         "id":  "prod-5",
+                         "slug":  "oversized-hoodie-full-set",
+                         "name":  "OVERSIZED HOODIE - FULL SET",
+                         "price":  1300,
+                         "compareAtPrice":  1450,
+                         "badge":  "SALE",
+                         "stock":  14,
+                         "lowStockThreshold":  4,
+                         "collections":  [
+                                             "full-sets",
+                                             "winter-27"
+                                         ],
+                         "description":  "Complete tonal 2-piece uniform pairing our signature Oversized Hoodie with matching Wide Leg Sweatpants.",
+                         "fitGuide":  "Male: 187 cm | Size: L — Female: 160 cm | Size: M",
+                         "sizes":  [
+                                       "M",
+                                       "L",
+                                       "XL",
+                                       "2XL"
+                                   ],
+                         "colors":  [
+                                        {
+                                            "name":  "Black",
+                                            "hex":  "#111111",
+                                            "image":  "images/variants/prod-5-black.jpg"
+                                        },
+                                        {
+                                            "name":  "Dark Green",
+                                            "hex":  "#1E3529",
+                                            "image":  "images/variants/prod-5-dark-green.jpg"
+                                        },
+                                        {
+                                            "name":  "Cyan",
+                                            "hex":  "#2596BE",
+                                            "image":  "images/variants/prod-5-cyan.jpg"
+                                        },
+                                        {
+                                            "name":  "Light Grey",
+                                            "hex":  "#C4C4C6",
+                                            "image":  "images/variants/prod-5-light-grey.jpg"
+                                        },
+                                        {
+                                            "name":  "White",
+                                            "hex":  "#F4F4F0",
+                                            "image":  "images/variants/prod-5-white.jpg"
+                                        },
+                                        {
+                                            "name":  "Pink",
+                                            "hex":  "#EABEC7",
+                                            "image":  "images/variants/prod-5-pink.jpg"
+                                        }
+                                    ],
+                         "images":  [
+                                        "images/variants/prod-5-black.jpg",
+                                        "images/variants/prod-5-dark-green.jpg",
+                                        "images/variants/prod-5-cyan.jpg",
+                                        "images/variants/prod-5-light-grey.jpg",
+                                        "images/variants/prod-5-white.jpg",
+                                        "images/variants/prod-5-pink.jpg"
+                                    ],
+                         "sizeChart":  [
+                                           {
+                                               "size":  "M",
+                                               "chest":  "60 cm",
+                                               "length":  "72 cm"
+                                           },
+                                           {
+                                               "size":  "L",
+                                               "chest":  "62 cm",
+                                               "length":  "74 cm"
+                                           },
+                                           {
+                                               "size":  "XL",
+                                               "chest":  "64 cm",
+                                               "length":  "75 cm"
+                                           },
+                                           {
+                                               "size":  "2XL",
+                                               "chest":  "66 cm",
+                                               "length":  "78 cm"
+                                           }
+                                       ],
+                         "sizeChartImage":  "images/size-charts/sc-full-set.png"
+                     },
+                     {
+                         "id":  "prod-6",
+                         "slug":  "wide-leg-sweatpants",
+                         "name":  "COTTON WIDE LEG PANTS",
+                         "price":  750,
+                         "compareAtPrice":  null,
+                         "badge":  "",
+                         "stock":  24,
+                         "lowStockThreshold":  5,
+                         "collections":  [
+                                             "sweat-pants",
+                                             "winter-27"
+                                         ],
+                         "description":  "Open-hem wide leg heavyweight fleece sweatpants with internal cotton drawstring and deep side pockets.",
+                         "fitGuide":  "Male: 185 cm | Size: L — Female: 165 cm | Size: M",
+                         "sizes":  [
+                                       "L",
+                                       "XL",
+                                       "2XL"
+                                   ],
+                         "colors":  [
+                                        {
+                                            "name":  "Light Grey",
+                                            "hex":  "#C4C4C6",
+                                            "image":  "images/variants/prod-6-light-grey.jpg"
+                                        },
+                                        {
+                                            "name":  "Black",
+                                            "hex":  "#111111",
+                                            "image":  "images/variants/prod-6-black.jpg"
+                                        },
+                                        {
+                                            "name":  "Burgundy",
+                                            "hex":  "#4D111D",
+                                            "image":  "images/variants/prod-6-burgundy.jpg"
+                                        },
+                                        {
+                                            "name":  "Dark Green",
+                                            "hex":  "#1E3529",
+                                            "image":  "images/variants/prod-6-dark-green.jpg"
+                                        },
+                                        {
+                                            "name":  "White",
+                                            "hex":  "#F4F4F0",
+                                            "image":  "images/variants/prod-6-white.jpg"
+                                        },
+                                        {
+                                            "name":  "Pink",
+                                            "hex":  "#EABEC7",
+                                            "image":  "images/variants/prod-6-pink.jpg"
+                                        }
+                                    ],
+                         "images":  [
+                                        "images/variants/prod-6-light-grey.jpg",
+                                        "images/variants/prod-6-black.jpg",
+                                        "images/variants/prod-6-burgundy.jpg",
+                                        "images/variants/prod-6-dark-green.jpg",
+                                        "images/variants/prod-6-white.jpg",
+                                        "images/variants/prod-6-pink.jpg"
+                                    ],
+                         "sizeChart":  [
+                                           {
+                                               "size":  "M",
+                                               "chest":  "38 cm (Waist)",
+                                               "length":  "102 cm"
+                                           },
+                                           {
+                                               "size":  "L",
+                                               "chest":  "40 cm (Waist)",
+                                               "length":  "104 cm"
+                                           },
+                                           {
+                                               "size":  "XL",
+                                               "chest":  "42 cm (Waist)",
+                                               "length":  "106 cm"
+                                           },
+                                           {
+                                               "size":  "2XL",
+                                               "chest":  "44 cm (Waist)",
+                                               "length":  "108 cm"
+                                           }
+                                       ],
+                         "sizeChartImage":  "images/size-charts/sc-sweatpants.png"
+                     },
+                     {
+                         "id":  "prod-10",
+                         "slug":  "keep-growing-oversized",
+                         "name":  "KEEP GROWING - OVERSIZED",
+                         "price":  650,
+                         "compareAtPrice":  750,
+                         "badge":  "SALE",
+                         "stock":  12,
+                         "lowStockThreshold":  4,
+                         "collections":  [
+                                             "printed-shirts"
+                                         ],
+                         "description":  "Heavyweight boxy tee featuring distressed puff-ink typography graphic across the chest.",
+                         "fitGuide":  "Male: 187 cm | Size: L — Female: 160 cm | Size: M",
+                         "sizes":  [
+                                       "M",
+                                       "L",
+                                       "XL",
+                                       "2XL"
+                                   ],
+                         "colors":  [
+                                        {
+                                            "name":  "Navy",
+                                            "hex":  "#121A2E",
+                                            "image":  "images/variants/prod-10-navy.png"
+                                        },
+                                        {
+                                            "name":  "Pink",
+                                            "hex":  "#EABEC7",
+                                            "image":  "images/variants/prod-10-pink.png"
+                                        }
+                                    ],
+                         "images":  [
+                                        "images/variants/prod-10-navy.png",
+                                        "images/variants/prod-10-pink.png"
+                                    ],
+                         "sizeChart":  [
+                                           {
+                                               "size":  "M",
+                                               "chest":  "58 cm",
+                                               "length":  "72 cm"
+                                           },
+                                           {
+                                               "size":  "L",
+                                               "chest":  "60 cm",
+                                               "length":  "74 cm"
+                                           },
+                                           {
+                                               "size":  "XL",
+                                               "chest":  "62 cm",
+                                               "length":  "76 cm"
+                                           },
+                                           {
+                                               "size":  "2XL",
+                                               "chest":  "64 cm",
+                                               "length":  "78 cm"
+                                           }
+                                       ],
+                         "sizeChartImage":  "images/size-charts/sc-oversize-shirt.png"
+                     },
+                     {
+                         "id":  "prod-11",
+                         "slug":  "mission-done-boxfit",
+                         "name":  "MISSION DONE - BOXFIT",
+                         "price":  500,
+                         "compareAtPrice":  750,
+                         "badge":  "SALE",
+                         "stock":  9,
+                         "lowStockThreshold":  4,
+                         "collections":  [
+                                             "printed-shirts"
+                                         ],
+                         "description":  "Boxfit graphic t-shirt with high-density plastisol front artwork.",
+                         "fitGuide":  "Male: 185 cm | Size: L — Female: 163 cm | Size: M",
+                         "sizes":  [
+                                       "M",
+                                       "L",
+                                       "XL",
+                                       "2XL"
+                                   ],
+                         "colors":  [
+                                        {
+                                            "name":  "Red",
+                                            "hex":  "#B81D24",
+                                            "image":  "images/variants/prod-11-red.png"
+                                        },
+                                        {
+                                            "name":  "White",
+                                            "hex":  "#F4F4F0",
+                                            "image":  "images/variants/prod-11-white.png"
+                                        }
+                                    ],
+                         "images":  [
+                                        "images/variants/prod-11-red.png",
+                                        "images/variants/prod-11-white.png"
+                                    ],
+                         "sizeChart":  [
+                                           {
+                                               "size":  "M",
+                                               "chest":  "56 cm",
+                                               "length":  "67 cm"
+                                           },
+                                           {
+                                               "size":  "L",
+                                               "chest":  "58 cm",
+                                               "length":  "69 cm"
+                                           },
+                                           {
+                                               "size":  "XL",
+                                               "chest":  "60 cm",
+                                               "length":  "71 cm"
+                                           },
+                                           {
+                                               "size":  "2XL",
+                                               "chest":  "62 cm",
+                                               "length":  "73 cm"
+                                           }
+                                       ],
+                         "sizeChartImage":  "images/size-charts/sc-boxfit-shirt.png"
+                     },
+                     {
+                         "id":  "prod-12",
+                         "slug":  "all-eyes-on-me-oversized",
+                         "name":  "ALL EYES ON ME - OVERSIZED",
+                         "price":  500,
+                         "compareAtPrice":  750,
+                         "badge":  "SALE",
+                         "stock":  4,
+                         "lowStockThreshold":  5,
+                         "collections":  [
+                                             "printed-shirts"
+                                         ],
+                         "description":  "Oversized statement tee printed on 260GSM heavyweight pre-shrunk cotton.",
+                         "fitGuide":  "Male: 187 cm | Size: L — Female: 160 cm | Size: M",
+                         "sizes":  [
+                                       "M",
+                                       "L",
+                                       "XL",
+                                       "2XL"
+                                   ],
+                         "colors":  [
+                                        {
+                                            "name":  "Blue",
+                                            "hex":  "#1238B5",
+                                            "image":  "images/variants/prod-12-blue.png"
+                                        },
+                                        {
+                                            "name":  "Red",
+                                            "hex":  "#B81D24",
+                                            "image":  "images/variants/prod-12-red.png"
+                                        }
+                                    ],
+                         "images":  [
+                                        "images/variants/prod-12-blue.png",
+                                        "images/variants/prod-12-red.png"
+                                    ],
+                         "sizeChart":  [
+                                           {
+                                               "size":  "M",
+                                               "chest":  "58 cm",
+                                               "length":  "72 cm"
+                                           },
+                                           {
+                                               "size":  "L",
+                                               "chest":  "60 cm",
+                                               "length":  "74 cm"
+                                           },
+                                           {
+                                               "size":  "XL",
+                                               "chest":  "62 cm",
+                                               "length":  "76 cm"
+                                           },
+                                           {
+                                               "size":  "2XL",
+                                               "chest":  "64 cm",
+                                               "length":  "78 cm"
+                                           }
+                                       ],
+                         "sizeChartImage":  "images/size-charts/sc-oversize-shirt.png"
+                     },
+                     {
+                         "id":  "prod-13",
+                         "slug":  "quarter-zip-sweatshirt",
+                         "name":  "QUARTER-ZIP OVERSIZED",
+                         "price":  600,
+                         "compareAtPrice":  750,
+                         "badge":  "SALE",
+                         "stock":  20,
+                         "lowStockThreshold":  5,
+                         "collections":  [
+                                             "hoodies",
+                                             "winter-27",
+                                             "best-seller"
+                                         ],
+                         "description":  "Heavyweight 100% Egyptian combed cotton streetwear silhouette crafted for everyday comfort and structure.",
+                         "fitGuide":  "Male: 187 cm | Size: L — Female: 162 cm | Size: M",
+                         "sizes":  [
+                                       "M",
+                                       "L",
+                                       "XL",
+                                       "2XL"
+                                   ],
+                         "colors":  [
+                                        {
+                                            "name":  "Burgundy",
+                                            "hex":  "#4D111D",
+                                            "image":  "images/variants/prod-13-burgundy.jpg"
+                                        },
+                                        {
+                                            "name":  "Black",
+                                            "hex":  "#111111",
+                                            "image":  "images/variants/prod-13-black.png"
+                                        },
+                                        {
+                                            "name":  "Brown",
+                                            "hex":  "#4B3429",
+                                            "image":  "images/variants/prod-13-brown.png"
+                                        },
+                                        {
+                                            "name":  "Light Grey",
+                                            "hex":  "#C4C4C6",
+                                            "image":  "images/variants/prod-13-light-grey.png"
+                                        },
+                                        {
+                                            "name":  "Pink",
+                                            "hex":  "#EABEC7",
+                                            "image":  "images/variants/prod-13-pink.png"
+                                        },
+                                        {
+                                            "name":  "White",
+                                            "hex":  "#F4F4F0",
+                                            "image":  "images/variants/prod-13-white.png"
+                                        }
+                                    ],
+                         "images":  [
+                                        "images/variants/prod-13-burgundy.jpg",
+                                        "images/variants/prod-13-black.png",
+                                        "images/variants/prod-13-brown.png",
+                                        "images/variants/prod-13-light-grey.png",
+                                        "images/variants/prod-13-pink.png",
+                                        "images/variants/prod-13-white.png"
+                                    ],
+                         "sizeChartImage":  "images/size-charts/sc-oversized-hoodie.jpg",
+                         "sizeChart":  [
+                                           {
+                                               "chest":  "60 cm",
+                                               "size":  "M",
+                                               "length":  "72 cm"
+                                           },
+                                           {
+                                               "chest":  "62 cm",
+                                               "size":  "L",
+                                               "length":  "74 cm"
+                                           },
+                                           {
+                                               "chest":  "64 cm",
+                                               "size":  "XL",
+                                               "length":  "75 cm"
+                                           },
+                                           {
+                                               "chest":  "66 cm",
+                                               "size":  "2XL",
+                                               "length":  "78 cm"
+                                           }
+                                       ]
+                     },
+                     {
+                         "id":  "prod-14",
+                         "slug":  "box-fit-hoodie-full-set",
+                         "name":  "BOX FIT HOODIE - FULL SET",
+                         "price":  1300,
+                         "compareAtPrice":  1450,
+                         "badge":  "SALE",
+                         "stock":  20,
+                         "lowStockThreshold":  5,
+                         "collections":  [
+                                             "full-sets",
+                                             "winter-27"
+                                         ],
+                         "description":  "Heavyweight 100% Egyptian combed cotton streetwear silhouette crafted for everyday comfort and structure.",
+                         "fitGuide":  "Male: 187 cm | Size: L — Female: 162 cm | Size: M",
+                         "sizes":  [
+                                       "M",
+                                       "L",
+                                       "XL",
+                                       "2XL"
+                                   ],
+                         "colors":  [
+                                        {
+                                            "name":  "White",
+                                            "hex":  "#F4F4F0",
+                                            "image":  "images/variants/prod-14-white.jpg"
+                                        },
+                                        {
+                                            "name":  "Black",
+                                            "hex":  "#111111",
+                                            "image":  "images/variants/prod-14-black.jpg"
+                                        },
+                                        {
+                                            "name":  "Burgundy",
+                                            "hex":  "#4D111D",
+                                            "image":  "images/variants/prod-14-burgundy.jpg"
+                                        },
+                                        {
+                                            "name":  "Grey",
+                                            "hex":  "#7A7A7C",
+                                            "image":  "images/variants/prod-14-grey.jpg"
+                                        },
+                                        {
+                                            "name":  "Light Grey",
+                                            "hex":  "#C4C4C6",
+                                            "image":  "images/variants/prod-14-light-grey.jpg"
+                                        }
+                                    ],
+                         "images":  [
+                                        "images/variants/prod-14-white.jpg",
+                                        "images/variants/prod-14-black.jpg",
+                                        "images/variants/prod-14-burgundy.jpg",
+                                        "images/variants/prod-14-grey.jpg",
+                                        "images/variants/prod-14-light-grey.jpg"
+                                    ],
+                         "sizeChartImage":  "images/size-charts/sc-boxfit-full-set.jpg",
+                         "sizeChart":  [
+                                           {
+                                               "chest":  "60 cm",
+                                               "size":  "M",
+                                               "length":  "72 cm"
+                                           },
+                                           {
+                                               "chest":  "62 cm",
+                                               "size":  "L",
+                                               "length":  "74 cm"
+                                           },
+                                           {
+                                               "chest":  "64 cm",
+                                               "size":  "XL",
+                                               "length":  "75 cm"
+                                           },
+                                           {
+                                               "chest":  "66 cm",
+                                               "size":  "2XL",
+                                               "length":  "78 cm"
+                                           }
+                                       ]
+                     },
+                     {
+                         "id":  "prod-15",
+                         "slug":  "box-fit-crewneck-full-set",
+                         "name":  "BOX FIT CREWNECK - FULL SET",
+                         "price":  1250,
+                         "compareAtPrice":  1400,
+                         "badge":  "SALE",
+                         "stock":  20,
+                         "lowStockThreshold":  5,
+                         "collections":  [
+                                             "full-sets",
+                                             "winter-27"
+                                         ],
+                         "description":  "Heavyweight 100% Egyptian combed cotton streetwear silhouette crafted for everyday comfort and structure.",
+                         "fitGuide":  "Male: 187 cm | Size: L — Female: 162 cm | Size: M",
+                         "sizes":  [
+                                       "M",
+                                       "L",
+                                       "XL",
+                                       "2XL"
+                                   ],
+                         "colors":  [
+                                        {
+                                            "name":  "Burgundy",
+                                            "hex":  "#4D111D",
+                                            "image":  "images/variants/prod-15-burgundy.jpg"
+                                        },
+                                        {
+                                            "name":  "Black",
+                                            "hex":  "#111111",
+                                            "image":  "images/variants/prod-15-black.jpg"
+                                        },
+                                        {
+                                            "name":  "White",
+                                            "hex":  "#F4F4F0",
+                                            "image":  "images/variants/prod-15-white.jpg"
+                                        },
+                                        {
+                                            "name":  "Grey",
+                                            "hex":  "#7A7A7C",
+                                            "image":  "images/variants/prod-15-grey.jpg"
+                                        },
+                                        {
+                                            "name":  "Dark Grey",
+                                            "hex":  "#3A3A3C",
+                                            "image":  "images/variants/prod-15-dark-grey.png"
+                                        }
+                                    ],
+                         "images":  [
+                                        "images/variants/prod-15-burgundy.jpg",
+                                        "images/variants/prod-15-black.jpg",
+                                        "images/variants/prod-15-white.jpg",
+                                        "images/variants/prod-15-grey.jpg",
+                                        "images/variants/prod-15-dark-grey.png"
+                                    ],
+                         "sizeChartImage":  "images/size-charts/sc-fullset-crewneck-boxy.png",
+                         "sizeChart":  [
+                                           {
+                                               "chest":  "60 cm",
+                                               "size":  "M",
+                                               "length":  "72 cm"
+                                           },
+                                           {
+                                               "chest":  "62 cm",
+                                               "size":  "L",
+                                               "length":  "74 cm"
+                                           },
+                                           {
+                                               "chest":  "64 cm",
+                                               "size":  "XL",
+                                               "length":  "75 cm"
+                                           },
+                                           {
+                                               "chest":  "66 cm",
+                                               "size":  "2XL",
+                                               "length":  "78 cm"
+                                           }
+                                       ]
+                     },
+                     {
+                         "id":  "prod-16",
+                         "slug":  "oversized-crewneck-full-set",
+                         "name":  "OVERSIZED CREWNECK - FULL SET",
+                         "price":  1250,
+                         "compareAtPrice":  1400,
+                         "badge":  "SALE",
+                         "stock":  20,
+                         "lowStockThreshold":  5,
+                         "collections":  [
+                                             "full-sets",
+                                             "winter-27"
+                                         ],
+                         "description":  "Heavyweight 100% Egyptian combed cotton streetwear silhouette crafted for everyday comfort and structure.",
+                         "fitGuide":  "Male: 187 cm | Size: L — Female: 162 cm | Size: M",
+                         "sizes":  [
+                                       "M",
+                                       "L",
+                                       "XL",
+                                       "2XL"
+                                   ],
+                         "colors":  [
+                                        {
+                                            "name":  "White",
+                                            "hex":  "#F4F4F0",
+                                            "image":  "images/variants/prod-16-white.jpg"
+                                        },
+                                        {
+                                            "name":  "Black",
+                                            "hex":  "#111111",
+                                            "image":  "images/variants/prod-16-black.jpg"
+                                        },
+                                        {
+                                            "name":  "Burgundy",
+                                            "hex":  "#4D111D",
+                                            "image":  "images/variants/prod-16-burgundy.jpg"
+                                        },
+                                        {
+                                            "name":  "Brown",
+                                            "hex":  "#4B3429",
+                                            "image":  "images/variants/prod-16-brown.jpg"
+                                        },
+                                        {
+                                            "name":  "Dark Green",
+                                            "hex":  "#1E3529",
+                                            "image":  "images/variants/prod-16-dark-green.jpg"
+                                        },
+                                        {
+                                            "name":  "Cyan",
+                                            "hex":  "#2596BE",
+                                            "image":  "images/variants/prod-16-cyan.jpg"
+                                        },
+                                        {
+                                            "name":  "Grey",
+                                            "hex":  "#7A7A7C",
+                                            "image":  "images/variants/prod-16-grey.jpg"
+                                        },
+                                        {
+                                            "name":  "Light Grey",
+                                            "hex":  "#C4C4C6",
+                                            "image":  "images/variants/prod-16-light-grey.jpg"
+                                        },
+                                        {
+                                            "name":  "Pink",
+                                            "hex":  "#EABEC7",
+                                            "image":  "images/variants/prod-16-pink.jpg"
+                                        }
+                                    ],
+                         "images":  [
+                                        "images/variants/prod-16-white.jpg",
+                                        "images/variants/prod-16-black.jpg",
+                                        "images/variants/prod-16-burgundy.jpg",
+                                        "images/variants/prod-16-brown.jpg",
+                                        "images/variants/prod-16-dark-green.jpg",
+                                        "images/variants/prod-16-cyan.jpg",
+                                        "images/variants/prod-16-grey.jpg",
+                                        "images/variants/prod-16-light-grey.jpg",
+                                        "images/variants/prod-16-pink.jpg"
+                                    ],
+                         "sizeChartImage":  "images/size-charts/sc-fullset-crewneck-oversize.png",
+                         "sizeChart":  [
+                                           {
+                                               "chest":  "60 cm",
+                                               "size":  "M",
+                                               "length":  "72 cm"
+                                           },
+                                           {
+                                               "chest":  "62 cm",
+                                               "size":  "L",
+                                               "length":  "74 cm"
+                                           },
+                                           {
+                                               "chest":  "64 cm",
+                                               "size":  "XL",
+                                               "length":  "75 cm"
+                                           },
+                                           {
+                                               "chest":  "66 cm",
+                                               "size":  "2XL",
+                                               "length":  "78 cm"
+                                           }
+                                       ]
+                     },
+                     {
+                         "id":  "prod-17",
+                         "slug":  "future-in-artist-oversized",
+                         "name":  "FUTURE IN ARTIST - OVERSIZED",
+                         "price":  650,
+                         "compareAtPrice":  750,
+                         "badge":  "SALE",
+                         "stock":  20,
+                         "lowStockThreshold":  5,
+                         "collections":  [
+                                             "printed-shirts"
+                                         ],
+                         "description":  "Heavyweight 100% Egyptian combed cotton streetwear silhouette crafted for everyday comfort and structure.",
+                         "fitGuide":  "Male: 187 cm | Size: L — Female: 162 cm | Size: M",
+                         "sizes":  [
+                                       "M",
+                                       "L",
+                                       "XL",
+                                       "XXL"
+                                   ],
+                         "colors":  [
+                                        {
+                                            "name":  "Black",
+                                            "hex":  "#111111",
+                                            "image":  "images/variants/prod-17-black.png"
+                                        },
+                                        {
+                                            "name":  "Red",
+                                            "hex":  "#B81D24",
+                                            "image":  "images/variants/prod-17-red.png"
+                                        }
+                                    ],
+                         "images":  [
+                                        "images/variants/prod-17-cover.png",
+                                        "images/variants/prod-17-black.png",
+                                        "images/variants/prod-17-red.png"
+                                    ],
+                         "sizeChartImage":  "images/size-charts/sc-oversize-shirt.png",
+                         "sizeChart":  [
+                                           {
+                                               "chest":  "60 cm",
+                                               "size":  "M",
+                                               "length":  "72 cm"
+                                           },
+                                           {
+                                               "chest":  "62 cm",
+                                               "size":  "L",
+                                               "length":  "74 cm"
+                                           },
+                                           {
+                                               "chest":  "64 cm",
+                                               "size":  "XL",
+                                               "length":  "75 cm"
+                                           },
+                                           {
+                                               "chest":  "66 cm",
+                                               "size":  "2XL",
+                                               "length":  "78 cm"
+                                           }
+                                       ]
+                     },
+                     {
+                         "id":  "prod-18",
+                         "slug":  "artist-boxfit",
+                         "name":  "ARTIST - BOXFIT",
+                         "price":  500,
+                         "compareAtPrice":  750,
+                         "badge":  "SALE",
+                         "stock":  20,
+                         "lowStockThreshold":  5,
+                         "collections":  [
+                                             "printed-shirts"
+                                         ],
+                         "description":  "Heavyweight 100% Egyptian combed cotton streetwear silhouette crafted for everyday comfort and structure.",
+                         "fitGuide":  "Male: 187 cm | Size: L — Female: 162 cm | Size: M",
+                         "sizes":  [
+                                       "M",
+                                       "L",
+                                       "XL",
+                                       "XXL"
+                                   ],
+                         "colors":  [
+                                        {
+                                            "name":  "Navy",
+                                            "hex":  "#121A2E",
+                                            "image":  "images/variants/prod-18-navy.png"
+                                        },
+                                        {
+                                            "name":  "Black",
+                                            "hex":  "#111111",
+                                            "image":  "images/variants/prod-18-black.png"
+                                        }
+                                    ],
+                         "images":  [
+                                        "images/variants/prod-18-navy.png",
+                                        "images/variants/prod-18-black.png"
+                                    ],
+                         "sizeChartImage":  "images/size-charts/sc-boxfit-shirt.png",
+                         "sizeChart":  [
+                                           {
+                                               "chest":  "60 cm",
+                                               "size":  "M",
+                                               "length":  "72 cm"
+                                           },
+                                           {
+                                               "chest":  "62 cm",
+                                               "size":  "L",
+                                               "length":  "74 cm"
+                                           },
+                                           {
+                                               "chest":  "64 cm",
+                                               "size":  "XL",
+                                               "length":  "75 cm"
+                                           },
+                                           {
+                                               "chest":  "66 cm",
+                                               "size":  "2XL",
+                                               "length":  "78 cm"
+                                           }
+                                       ]
+                     },
+                     {
+                         "id":  "prod-19",
+                         "slug":  "we-are-artist-oversized",
+                         "name":  "WE ARE ARTIST - OVERSIZED",
+                         "price":  500,
+                         "compareAtPrice":  750,
+                         "badge":  "SALE",
+                         "stock":  20,
+                         "lowStockThreshold":  5,
+                         "collections":  [
+                                             "printed-shirts"
+                                         ],
+                         "description":  "Heavyweight 100% Egyptian combed cotton streetwear silhouette crafted for everyday comfort and structure.",
+                         "fitGuide":  "Male: 187 cm | Size: L — Female: 162 cm | Size: M",
+                         "sizes":  [
+                                       "M",
+                                       "L",
+                                       "XL",
+                                       "XXL"
+                                   ],
+                         "colors":  [
+                                        {
+                                            "name":  "Dark Grey",
+                                            "hex":  "#3A3A3C",
+                                            "image":  "images/variants/prod-19-dark-grey.png"
+                                        }
+                                    ],
+                         "images":  [
+                                        "images/variants/prod-19-dark-grey.png"
+                                    ],
+                         "sizeChartImage":  "images/size-charts/sc-oversize-shirt.png",
+                         "sizeChart":  [
+                                           {
+                                               "chest":  "60 cm",
+                                               "size":  "M",
+                                               "length":  "72 cm"
+                                           },
+                                           {
+                                               "chest":  "62 cm",
+                                               "size":  "L",
+                                               "length":  "74 cm"
+                                           },
+                                           {
+                                               "chest":  "64 cm",
+                                               "size":  "XL",
+                                               "length":  "75 cm"
+                                           },
+                                           {
+                                               "chest":  "66 cm",
+                                               "size":  "2XL",
+                                               "length":  "78 cm"
+                                           }
+                                       ]
+                     },
+                     {
+                         "id":  "prod-20",
+                         "slug":  "girls-dont-cry-baby-tee",
+                         "name":  "GIRLS DON\u0027T CRY - BABY TEE",
+                         "price":  350,
+                         "compareAtPrice":  600,
+                         "badge":  "SALE",
+                         "stock":  20,
+                         "lowStockThreshold":  5,
+                         "collections":  [
+                                             "printed-shirts"
+                                         ],
+                         "description":  "Heavyweight 100% Egyptian combed cotton streetwear silhouette crafted for everyday comfort and structure.",
+                         "fitGuide":  "Male: 187 cm | Size: L — Female: 162 cm | Size: M",
+                         "sizes":  [
+                                       "M",
+                                       "L",
+                                       "XL"
+                                   ],
+                         "colors":  [
+                                        {
+                                            "name":  "White",
+                                            "hex":  "#F4F4F0",
+                                            "image":  "images/variants/prod-20-white.png"
+                                        }
+                                    ],
+                         "images":  [
+                                        "images/variants/prod-20-white.png"
+                                    ],
+                         "sizeChartImage":  "images/size-charts/sc-baby-tee.jpg",
+                         "sizeChart":  [
+                                           {
+                                               "chest":  "60 cm",
+                                               "size":  "M",
+                                               "length":  "72 cm"
+                                           },
+                                           {
+                                               "chest":  "62 cm",
+                                               "size":  "L",
+                                               "length":  "74 cm"
+                                           },
+                                           {
+                                               "chest":  "64 cm",
+                                               "size":  "XL",
+                                               "length":  "75 cm"
+                                           },
+                                           {
+                                               "chest":  "66 cm",
+                                               "size":  "2XL",
+                                               "length":  "78 cm"
+                                           }
+                                       ]
+                     },
+                     {
+                         "id":  "prod-21",
+                         "slug":  "morning-feast-ringer-baby-tee",
+                         "name":  "MORNING FEAST - RINGER BABY TEE",
+                         "price":  350,
+                         "compareAtPrice":  700,
+                         "badge":  "SALE",
+                         "stock":  20,
+                         "lowStockThreshold":  5,
+                         "collections":  [
+                                             "printed-shirts"
+                                         ],
+                         "description":  "Heavyweight 100% Egyptian combed cotton streetwear silhouette crafted for everyday comfort and structure.",
+                         "fitGuide":  "Male: 187 cm | Size: L — Female: 162 cm | Size: M",
+                         "sizes":  [
+                                       "M",
+                                       "L",
+                                       "XL"
+                                   ],
+                         "colors":  [
+                                        {
+                                            "name":  "White",
+                                            "hex":  "#F4F4F0",
+                                            "image":  "images/variants/prod-21-white.png"
+                                        }
+                                    ],
+                         "images":  [
+                                        "images/variants/prod-21-white.png"
+                                    ],
+                         "sizeChartImage":  "images/size-charts/sc-baby-tee.jpg",
+                         "sizeChart":  [
+                                           {
+                                               "chest":  "60 cm",
+                                               "size":  "M",
+                                               "length":  "72 cm"
+                                           },
+                                           {
+                                               "chest":  "62 cm",
+                                               "size":  "L",
+                                               "length":  "74 cm"
+                                           },
+                                           {
+                                               "chest":  "64 cm",
+                                               "size":  "XL",
+                                               "length":  "75 cm"
+                                           },
+                                           {
+                                               "chest":  "66 cm",
+                                               "size":  "2XL",
+                                               "length":  "78 cm"
+                                           }
+                                       ]
+                     },
+                     {
+                         "id":  "prod-22",
+                         "slug":  "lucky-love-baby-tee",
+                         "name":  "LUCKY LOVE - BABY TEE",
+                         "price":  350,
+                         "compareAtPrice":  600,
+                         "badge":  "SALE",
+                         "stock":  20,
+                         "lowStockThreshold":  5,
+                         "collections":  [
+                                             "printed-shirts"
+                                         ],
+                         "description":  "Heavyweight 100% Egyptian combed cotton streetwear silhouette crafted for everyday comfort and structure.",
+                         "fitGuide":  "Male: 187 cm | Size: L — Female: 162 cm | Size: M",
+                         "sizes":  [
+                                       "M",
+                                       "L",
+                                       "XL"
+                                   ],
+                         "colors":  [
+                                        {
+                                            "name":  "White",
+                                            "hex":  "#F4F4F0",
+                                            "image":  "images/variants/prod-22-white.png"
+                                        }
+                                    ],
+                         "images":  [
+                                        "images/variants/prod-22-white.png"
+                                    ],
+                         "sizeChartImage":  "images/size-charts/sc-baby-tee.jpg",
+                         "sizeChart":  [
+                                           {
+                                               "chest":  "60 cm",
+                                               "size":  "M",
+                                               "length":  "72 cm"
+                                           },
+                                           {
+                                               "chest":  "62 cm",
+                                               "size":  "L",
+                                               "length":  "74 cm"
+                                           },
+                                           {
+                                               "chest":  "64 cm",
+                                               "size":  "XL",
+                                               "length":  "75 cm"
+                                           },
+                                           {
+                                               "chest":  "66 cm",
+                                               "size":  "2XL",
+                                               "length":  "78 cm"
+                                           }
+                                       ]
+                     }
+                 ],
+    "orders":  [
+                   {
+                       "id":  "ORD-1001",
+                       "createdAt":  "2026-12-03T18:20:00Z",
+                       "customerName":  "Karim Hassan",
+                       "phone":  "01094827311",
+                       "governorate":  "Cairo",
+                       "address":  "14 El Merghany St, Heliopolis",
+                       "paymentMethod":  "Cash on Delivery",
+                       "status":  "Confirmed",
+                       "notes":  "Call before arrival",
+                       "items":  [
+                                     {
+                                         "productId":  "prod-1",
+                                         "name":  "OVERSIZED HOODIE",
+                                         "color":  "Burgundy",
+                                         "size":  "L",
+                                         "price":  700,
+                                         "qty":  2
+                                     }
+                                 ],
+                       "subtotal":  1400,
+                       "shipping":  75,
+                       "total":  1475
+                   }
+               ],
+    "subscribers":  [
+                        {
+                            "email":  "vip@winstore.eg",
+                            "createdAt":  "2026-12-01T10:00:00Z"
+                        }
+                    ],
+    "dataVersion":  10
+}
