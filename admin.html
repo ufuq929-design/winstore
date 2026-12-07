@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WIN STORE — لوحة التحكم (Dashboard)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/admin.css?v=10" />
+</head>
+<body>
+  <div class="pin-gate" id="pinGate" style="display:none;">
+    <div class="pin-card">
+      <div class="brand-badge">WIN STORE ADMIN</div>
+      <h2 id="pinTitle">أدخل رمز الدخول</h2>
+      <form id="pinForm">
+        <input type="password" id="pinInput" placeholder="••••" autocomplete="off" required />
+        <button type="submit" class="btn-primary" style="width:100%;">دخول</button>
+      </form>
+      <p id="pinError" style="color:#b91c1c;font-size:12px;margin-top:8px;display:none;"></p>
+    </div>
+  </div>
+
+  <div class="admin-shell">
+    <aside class="admin-sidebar">
+      <div class="sidebar-brand">
+        <img src="images/winstore-logo.png" id="dashLogoImg" alt="WIN STORE" style="width:150px;height:auto;filter:invert(1);margin-bottom:6px;" />
+        <div class="brand-ar" id="dashBrandAr" style="display:none;">وين ستور</div>
+        <div class="brand-en" id="dashBrandEn">WIN STORE · ADMIN</div>
+      </div>
+
+      <nav class="sidebar-nav" id="sidebarNav">
+        <button type="button" class="nav-item active" data-view="overview" data-ar="نظرة عامة" data-en="Overview">نظرة عامة</button>
+        <button type="button" class="nav-item" data-view="products" data-ar="المنتجات وتعديل الأسعار" data-en="Products & Prices">المنتجات وتعديل الأسعار</button>
+        <button type="button" class="nav-item" data-view="collections" data-ar="الأقسام والكولكشنات" data-en="Collections">الأقسام والكولكشنات</button>
+        <button type="button" class="nav-item" data-view="orders" data-ar="الطلبات" data-en="Orders">الطلبات</button>
+        <button type="button" class="nav-item" data-view="settings" data-ar="إعدادات المتجر" data-en="Store Settings">إعدادات المتجر</button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button type="button" class="btn-outline" id="langToggleBtn" style="width:100%;margin-bottom:8px;">English</button>
+        <a href="index.html" target="_blank" class="btn-primary" style="width:100%;text-align:center;" id="viewStoreLink" data-ar="عرض المتجر ↗" data-en="View Live Store ↗">عرض المتجر ↗</a>
+      </div>
+    </aside>
+
+    <main class="admin-main">
+      <header class="admin-topbar">
+        <h1 id="viewTitle">نظرة عامة</h1>
+        <div class="topbar-actions">
+          <button type="button" class="btn-outline" id="exportJsonBtn" style="display:none;" data-ar="تصدير store.json" data-en="Export store.json">تصدير store.json</button>
+          <button type="button" class="btn-primary" id="topAddProductBtn" data-ar="+ إضافة منتج جديد" data-en="+ Add Product">+ إضافة منتج جديد</button>
+        </div>
+      </header>
+
+      <div class="admin-content" id="adminContent"></div>
+    </main>
+  </div>
+
+  <div class="admin-modal-overlay" id="adminModalOverlay">
+    <div class="admin-modal" id="adminModal"></div>
+  </div>
+
+  <div class="admin-toast" id="adminToast"></div>
+
+  <script src="js/api-client.js?v=10"></script>
+  <script src="js/admin.js?v=10"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "winstore",
+  "version": "1.0.0",
+  "description": "WIN STORE Luxury 3D Streetwear Storefront & Admin Dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

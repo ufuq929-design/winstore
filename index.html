@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WIN STORE — Luxury 3D Streetwear Flagship</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/store.css?v=10" />
+</head>
+<body>
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar" id="announcementBar">
+    <div class="announcement-track" id="announcementTrack">
+      <span>WIN STORE · BLANK SEASON 27 JUST BEGUN · 480GSM HEAVYWEIGHT ESSENTIALS</span>
+      <span>WIN STORE · BLANK SEASON 27 JUST BEGUN · 480GSM HEAVYWEIGHT ESSENTIALS</span>
+      <span>WIN STORE · BLANK SEASON 27 JUST BEGUN · 480GSM HEAVYWEIGHT ESSENTIALS</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header over-hero" id="siteHeader">
+    <div class="header-left">
+      <button class="hamburger-btn" id="menuOpenBtn" aria-label="Menu">
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#/" data-route="/">Home</a>
+        <a href="#/collections/all" data-route="/collections/all">SHOP</a>
+        <div class="nav-dropdown-wrap">
+          <button type="button" id="winterNavBtn">WINTER 27 ▾</button>
+          <div class="nav-dropdown-menu">
+            <a href="#/collections/full-sets" data-route="/collections/full-sets">FULL SETS</a>
+            <a href="#/collections/sweat-pants" data-route="/collections/sweat-pants">WIDE LEG SWEATPANTS</a>
+            <a href="#/products/quarter-zip-sweatshirt" data-route="/products/quarter-zip-sweatshirt">Quarter-zip Oversized</a>
+            <a href="#/products/boxfit-crewneck" data-route="/products/boxfit-crewneck">Boxfit Crewneck</a>
+            <a href="#/products/oversized-crewneck" data-route="/products/oversized-crewneck">Oversize Crewneck</a>
+            <a href="#/products/oversized-hoodie" data-route="/products/oversized-hoodie">Oversize Hoodies</a>
+            <a href="#/products/boxfit-hoodie" data-route="/products/boxfit-hoodie">BoxFit Hoodie</a>
+          </div>
+        </div>
+        <a href="#/pages/our-branch" data-route="/pages/our-branch">OUR BRANCH</a>
+      </nav>
+    </div>
+
+    <a href="#/" data-route="/" class="logo-link" aria-label="WIN STORE Home">
+      <img src="images/winstore-logo.png" alt="WIN STORE" class="brand-logo-img" id="headerLogoImg" />
+    </a>
+
+    <div class="header-right">
+      <a href="admin.html" class="header-admin-pill" title="Dashboard">ADMIN</a>
+      <button class="icon-btn" id="searchOpenBtn" aria-label="Search">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <circle cx="11" cy="11" r="7.5" />
+          <path d="M16.5 16.5L21 21" />
+        </svg>
+      </button>
+      <button class="icon-btn" id="cartOpenBtn" aria-label="Shopping Bag">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M6 7h12l1.2 13H4.8L6 7z" />
+          <path d="M9 7a3 3 0 0 1 6 0" />
+        </svg>
+        <span class="cart-badge" id="cartBadge" style="display:none;">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Dynamic Content -->
+  <main id="appMain"></main>
+
+  <!-- Luxury Obsidian Footer -->
+  <footer class="site-footer" id="siteFooter">
+    <div class="footer-top-grid">
+      <div class="footer-newsletter">
+        <div class="footer-eyebrow">PRIVATE CLIENTELE</div>
+        <div class="footer-newsletter-title">JOIN OUR LIST</div>
+        <div class="footer-newsletter-sub">early access, exclusive 3D drops &amp; VIP rewards.</div>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" id="newsletterEmail" placeholder="your@email.com" required />
+          <button type="submit" aria-label="Subscribe">&rarr;</button>
+        </form>
+        <div class="newsletter-msg" id="newsletterMsg" style="display:none;"></div>
+      </div>
+
+      <div class="footer-brand-note">
+        <div class="footer-eyebrow">CONTACT</div>
+        <p id="footerContactText">support@winstore.eg</p>
+      </div>
+    </div>
+
+    <div class="footer-meta-row">
+      <div id="footerCopyright">&copy; 2026 WIN STORE</div>
+      <div class="footer-links">
+        <button type="button" data-policy="privacy">Privacy policy</button>
+        <button type="button" data-policy="refund">Refund policy</button>
+        <button type="button" data-policy="terms">Terms of service</button>
+        <button type="button" data-policy="contact">Contact information</button>
+        <button type="button" data-policy="shipping">Shipping policy</button>
+        <a href="admin.html" class="footer-dash-link">Dashboard (لوحة التحكم)</a>
+      </div>
+    </div>
+
+    <div class="footer-logo-showcase">
+      <img src="images/winstore-logo.png" alt="WIN STORE" class="footer-logo-img" id="footerLogoImg" />
+    </div>
+  </footer>
+
+  <!-- Backdrop -->
+  <div class="overlay-backdrop" id="overlayBackdrop"></div>
+
+  <!-- Slide-Down Menu Drawer -->
+  <aside class="menu-drawer" id="menuDrawer" aria-hidden="true">
+    <div class="menu-drawer-top">
+      <button type="button" id="menuCloseBtn" aria-label="Close Menu" style="justify-self:start;font-size:22px;">&times;</button>
+      <a href="#/" data-route="/" class="logo-link">
+        <img src="images/winstore-logo.png" alt="WIN STORE" class="brand-logo-img dark-logo" id="drawerLogoImg" />
+      </a>
+      <div></div>
+    </div>
+    <div class="menu-drawer-links">
+      <a href="#/" data-route="/" class="menu-drawer-link">Home</a>
+      <a href="#/collections/all" data-route="/collections/all" class="menu-drawer-link">SHOP</a>
+      <div>
+        <button type="button" class="menu-drawer-link" id="drawerWinterToggle" style="width:100%;">
+          <span>WINTER 27</span>
+          <span>+</span>
+        </button>
+        <div class="menu-sublinks" id="drawerWinterSub">
+          <a href="#/collections/full-sets" data-route="/collections/full-sets">FULL SETS</a>
+          <a href="#/collections/sweat-pants" data-route="/collections/sweat-pants">WIDE LEG SWEATPANTS</a>
+          <a href="#/products/quarter-zip-sweatshirt" data-route="/products/quarter-zip-sweatshirt">Quarter-zip Oversized</a>
+          <a href="#/products/boxfit-crewneck" data-route="/products/boxfit-crewneck">Boxfit Crewneck</a>
+          <a href="#/products/oversized-crewneck" data-route="/products/oversized-crewneck">Oversize Crewneck</a>
+          <a href="#/products/oversized-hoodie" data-route="/products/oversized-hoodie">Oversize Hoodies</a>
+          <a href="#/products/boxfit-hoodie" data-route="/products/boxfit-hoodie">BoxFit Hoodie</a>
+        </div>
+      </div>
+      <a href="#/pages/our-branch" data-route="/pages/our-branch" class="menu-drawer-link">OUR BRANCH</a>
+      <a href="admin.html" class="menu-drawer-link" style="margin-top:10px;padding-top:14px;border-top:1px solid #e5e5e5;">DASHBOARD / لوحة التحكم</a>
+    </div>
+  </aside>
+
+  <!-- Predictive Search Drawer -->
+  <aside class="side-drawer" id="searchDrawer" aria-hidden="true">
+    <div class="drawer-header">
+      <div class="search-input-bar">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <circle cx="11" cy="11" r="7.5" />
+          <path d="M16.5 16.5L21 21" />
+        </svg>
+        <input type="text" id="searchInput" placeholder="Search hoodies, crewnecks, tees..." autocomplete="off" />
+      </div>
+      <button type="button" id="searchCloseBtn" aria-label="Close Search" style="font-size:22px;margin-left:12px;">&times;</button>
+    </div>
+    <div class="drawer-body" id="searchResultsBody"></div>
+  </aside>
+
+  <!-- Cart Drawer (YOUR BAG) -->
+  <aside class="side-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="drawer-header">
+      <div class="drawer-title">YOUR BAG <sup id="cartDrawerCount">0</sup></div>
+      <button type="button" id="cartCloseBtn" aria-label="Close Bag" style="font-size:22px;">&times;</button>
+    </div>
+    <div class="drawer-body" id="cartDrawerBody"></div>
+    <div class="drawer-footer" id="cartDrawerFooter" style="display:none;"></div>
+  </aside>
+
+  <!-- Filter Drawer -->
+  <aside class="side-drawer" id="filterDrawer" aria-hidden="true">
+    <div class="drawer-header">
+      <div class="drawer-title">FILTER &amp; SORT</div>
+      <button type="button" id="filterCloseBtn" aria-label="Close Filter" style="font-size:22px;">&times;</button>
+    </div>
+    <div class="drawer-body" id="filterDrawerBody"></div>
+    <div class="drawer-footer" style="display:flex;gap:10px;">
+      <button type="button" class="btn-outline" id="filterClearBtn" style="flex:1;">Remove all</button>
+      <button type="button" class="btn-black" id="filterApplyBtn" style="flex:1;">Apply</button>
+    </div>
+  </aside>
+
+  <!-- Generic Modal -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-card" id="modalCard"></div>
+  </div>
+
+  <div class="toast" id="toastEl"></div>
+
+  <script src="js/api-client.js?v=10"></script>
+  <script src="js/store.js?v=10"></script>
+</body>
+</html>
