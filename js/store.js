@@ -329,6 +329,43 @@
     state.heroAnimFrame = requestAnimationFrame(tick);
   }
 
+  function xmasTreeSvg(cls) {
+    return `
+      <svg class="${cls}" viewBox="0 0 140 190" aria-hidden="true">
+        <defs>
+          <radialGradient id="starGlow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#fef08a" stop-opacity="0.95"/>
+            <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <circle cx="70" cy="18" r="18" fill="url(#starGlow)"/>
+        <rect x="61" y="152" width="18" height="28" rx="2" fill="#5c3820"/>
+        <polygon points="70,18 32,72 108,72" fill="#0f5132"/>
+        <path d="M70,18 L54,42 Q70,48 86,42 Z" fill="rgba(255,255,255,0.22)"/>
+        <polygon points="70,46 22,110 118,110" fill="#146c43"/>
+        <path d="M70,46 L50,74 Q70,82 90,74 Z" fill="rgba(255,255,255,0.18)"/>
+        <polygon points="70,78 10,154 130,154" fill="#198754"/>
+        <path d="M36,68 Q70,80 104,68" fill="none" stroke="#eadbc3" stroke-width="2" stroke-dasharray="3 3"/>
+        <path d="M26,104 Q70,120 114,104" fill="none" stroke="#eadbc3" stroke-width="2.2" stroke-dasharray="3 3"/>
+        <path d="M16,144 Q70,162 124,144" fill="none" stroke="#eadbc3" stroke-width="2.4" stroke-dasharray="3 3"/>
+        <polygon points="70,4 74,14 84,14 76,20 79,30 70,24 61,30 64,20 56,14 66,14" fill="#fde047"/>
+        <circle cx="58" cy="54" r="4" fill="#dc2626" class="xmas-ornament"/>
+        <circle cx="82" cy="60" r="4" fill="#fde047" class="xmas-ornament"/>
+        <circle cx="48" cy="94" r="4.5" fill="#fde047" class="xmas-ornament"/>
+        <circle cx="72" cy="86" r="4.5" fill="#ffffff" class="xmas-ornament"/>
+        <circle cx="92" cy="98" r="4.5" fill="#dc2626" class="xmas-ornament"/>
+        <circle cx="36" cy="134" r="5" fill="#dc2626" class="xmas-ornament"/>
+        <circle cx="62" cy="126" r="5" fill="#fde047" class="xmas-ornament"/>
+        <circle cx="88" cy="136" r="5" fill="#ffffff" class="xmas-ornament"/>
+        <circle cx="106" cy="142" r="4.5" fill="#dc2626" class="xmas-ornament"/>
+        <rect x="20" y="162" width="22" height="18" rx="2" fill="#b91c1c"/>
+        <rect x="29" y="162" width="4" height="18" fill="#fde047"/>
+        <rect x="96" y="160" width="24" height="20" rx="2" fill="#b45309"/>
+        <rect x="106" y="160" width="4" height="20" fill="#ffffff"/>
+      </svg>
+    `;
+  }
+
   function renderHome(main) {
     const s = state.store.settings || {};
     const collections = state.store.collections || [];
@@ -363,21 +400,22 @@
     const tabProducts = products.filter(p => Array.isArray(p.collections) && p.collections.includes(state.activeTab));
 
     main.innerHTML = `
-      <!-- Luxury New Year 2027 Hero Showcase -->
-      <section class="hero-3d-section ny-hero-section">
+      <!-- Luxury Christmas & New Year 2027 Hero Showcase -->
+      <section class="hero-3d-section ny-hero-section xmas-hero-section">
         <canvas id="hero3dCanvas"></canvas>
         <div class="ny-festive-glow"></div>
+        <div class="xmas-treeline" aria-hidden="true"></div>
 
         <div class="hero-3d-container">
           <div>
-            <div class="hero-eyebrow-pill ny-eyebrow-pill">
+            <div class="hero-eyebrow-pill ny-eyebrow-pill xmas-eyebrow-pill">
               <span class="hero-pulse-dot"></span>
-              <span>&#10024; ${esc(s.storeName || 'WIN STORE')} &middot; HAPPY NEW YEAR 2027</span>
+              <span>&#127876; ${esc(s.storeName || 'WIN STORE')} &middot; CHRISTMAS &amp; NEW YEAR 2027</span>
             </div>
-            <div class="hero-3d-subtitle">${esc(s.heroSubtitle || 'WIN STORE ATELIER · NEW YEAR 2027')}</div>
+            <div class="hero-3d-subtitle">${esc(s.heroSubtitle || 'WIN STORE ATELIER · HOLIDAY EDITION')}</div>
             <h1 class="hero-3d-title">${esc(s.heroTitle || 'MADE TO BE YOURS')}</h1>
             <p class="hero-3d-desc">
-              Sculpted heavyweight 480GSM Egyptian cotton silhouettes crafted in Cairo. Celebrate the New Year drop with EGP 50 off every piece across our entire flagship collection.
+              Sculpted heavyweight 480GSM Egyptian cotton silhouettes crafted in Cairo. Celebrate Christmas &amp; New Year with EGP 50 off every piece across our festive collection.
             </p>
             <div class="hero-3d-actions">
               <a href="${esc(s.heroCtaLink || '/collections/winter-27')}" data-route="${esc(s.heroCtaLink || '/collections/winter-27')}" class="hero-btn-gold">${esc(s.heroCtaText || 'SHOP NOW')}</a>
@@ -386,28 +424,32 @@
             <div class="hero-metrics-row">
               <div class="hero-metric"><strong>480 GSM</strong><span>Egyptian Fleece</span></div>
               <div class="hero-metric"><strong>20,000+</strong><span>${esc(s.heroRatingText || 'Trusted Clients')}</span></div>
-              <div class="hero-metric"><strong>LE 50 OFF</strong><span>New Year 2027 Drop</span></div>
+              <div class="hero-metric"><strong>LE 50 OFF</strong><span>Holiday Event</span></div>
             </div>
           </div>
 
           <div class="hero-stage-col">
-            <div class="stage-flat-scene">
-              <div class="ny-corner ny-corner-tl"></div>
-              <div class="ny-corner ny-corner-tr"></div>
-              <div class="ny-corner ny-corner-bl"></div>
-              <div class="ny-corner ny-corner-br"></div>
-              <div class="float-tag-3d float-tag-top">
-                <div class="float-tag-label">NEW YEAR 2027</div>
-                <div class="float-tag-val">WIN STORE EDITION</div>
+            <div class="hero-xmas-stage-wrap">
+              ${xmasTreeSvg('hero-xmas-tree hero-xmas-tree-left')}
+              <div class="stage-flat-scene">
+                <div class="ny-corner ny-corner-tl"></div>
+                <div class="ny-corner ny-corner-tr"></div>
+                <div class="ny-corner ny-corner-bl"></div>
+                <div class="ny-corner ny-corner-br"></div>
+                <div class="float-tag-3d float-tag-top xmas-tag-top">
+                  <div class="float-tag-label">&#127876; MERRY CHRISTMAS</div>
+                  <div class="float-tag-val">HOLIDAY EDITION 27</div>
+                </div>
+                <div class="stage-3d-frame">
+                  <img src="${esc(featured.img)}" alt="${esc(featured.name)}" id="hero3dImg" />
+                </div>
+                <a href="#/products/${esc(featured.slug)}" data-route="/products/${esc(featured.slug)}" class="float-tag-3d float-tag-bottom">
+                  <div class="float-tag-label">FEATURED PIECE</div>
+                  <div class="float-tag-val" id="hero3dTitle">${esc(featured.name)}</div>
+                  <div style="font-size:12px;color:#eadbc3;margin-top:3px;" id="hero3dPrice">${fmtPrice(featured.price)} &rarr;</div>
+                </a>
               </div>
-              <div class="stage-3d-frame">
-                <img src="${esc(featured.img)}" alt="${esc(featured.name)}" id="hero3dImg" />
-              </div>
-              <a href="#/products/${esc(featured.slug)}" data-route="/products/${esc(featured.slug)}" class="float-tag-3d float-tag-bottom">
-                <div class="float-tag-label">FEATURED PIECE</div>
-                <div class="float-tag-val" id="hero3dTitle">${esc(featured.name)}</div>
-                <div style="font-size:12px;color:#eadbc3;margin-top:3px;" id="hero3dPrice">${fmtPrice(featured.price)} &rarr;</div>
-              </a>
+              ${xmasTreeSvg('hero-xmas-tree hero-xmas-tree-right')}
             </div>
 
             <div class="stage-controls-bar">
@@ -425,7 +467,7 @@
       <section class="category-section" id="categoryStrip">
         <div class="section-header-luxury">
           <div>
-            <div class="section-kicker">CURATED SILHOUETTES</div>
+            <div class="section-kicker">&#127876; HOLIDAY CAPSULE · CURATED SILHOUETTES</div>
             <h2 class="section-title-white">SHOP BY CATEGORY</h2>
           </div>
           <a href="#/collections/all" data-route="/collections/all" class="hero-btn-glass" style="padding:10px 20px;">VIEW ALL PIECES</a>
@@ -453,7 +495,9 @@
 
       <!-- Discover By Collection -->
       <section class="discover-section">
-        <div class="ny-ribbon-banner">&#10022; HAPPY NEW YEAR 2027 · FLAT LE 50 OFF EVERY PIECE &#10022;</div>
+        <div class="ny-ribbon-banner xmas-ribbon-banner">
+          &#127876; MERRY CHRISTMAS &amp; HAPPY NEW YEAR 2027 · FLAT LE 50 OFF EVERY PIECE &#127873;
+        </div>
         <h2 class="section-heading">DISCOVER BY COLLECTION</h2>
         <div class="section-sub-center">NEW YEAR 2027 FLAGSHIP · EGP 50 OFF ALL ITEMS</div>
         <div class="collection-tabs" role="tablist">
