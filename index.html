@@ -3,19 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>WIN STORE — Luxury 3D Streetwear Flagship</title>
+  <title>WIN STORE — Luxury Streetwear Flagship</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/store.css?v=10" />
+  <link rel="stylesheet" href="css/store.css?v=11" />
 </head>
 <body>
+  <canvas id="nySnowCanvas" class="ny-snow-canvas" aria-hidden="true"></canvas>
   <!-- Top Announcement Bar -->
-  <div class="announcement-bar" id="announcementBar">
+  <div class="announcement-bar ny-announcement" id="announcementBar">
     <div class="announcement-track" id="announcementTrack">
-      <span>WIN STORE · BLANK SEASON 27 JUST BEGUN · 480GSM HEAVYWEIGHT ESSENTIALS</span>
-      <span>WIN STORE · BLANK SEASON 27 JUST BEGUN · 480GSM HEAVYWEIGHT ESSENTIALS</span>
-      <span>WIN STORE · BLANK SEASON 27 JUST BEGUN · 480GSM HEAVYWEIGHT ESSENTIALS</span>
+      <span>WIN STORE · HAPPY NEW YEAR 2027 · EGP 50 OFF ALL PIECES</span>
+      <span>WIN STORE · HAPPY NEW YEAR 2027 · EGP 50 OFF ALL PIECES</span>
+      <span>WIN STORE · HAPPY NEW YEAR 2027 · EGP 50 OFF ALL PIECES</span>
     </div>
   </div>
 
@@ -34,6 +35,7 @@
           <div class="nav-dropdown-menu">
             <a href="#/collections/full-sets" data-route="/collections/full-sets">FULL SETS</a>
             <a href="#/collections/sweat-pants" data-route="/collections/sweat-pants">WIDE LEG SWEATPANTS</a>
+            <a href="#/products/double-zip-up-box-fit" data-route="/products/double-zip-up-box-fit">Double Zip-Up Box Fit</a>
             <a href="#/products/quarter-zip-sweatshirt" data-route="/products/quarter-zip-sweatshirt">Quarter-zip Oversized</a>
             <a href="#/products/boxfit-crewneck" data-route="/products/boxfit-crewneck">Boxfit Crewneck</a>
             <a href="#/products/oversized-crewneck" data-route="/products/oversized-crewneck">Oversize Crewneck</a>
@@ -50,7 +52,6 @@
     </a>
 
     <div class="header-right">
-      <a href="admin.html" class="header-admin-pill" title="Dashboard">ADMIN</a>
       <button class="icon-btn" id="searchOpenBtn" aria-label="Search">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
           <circle cx="11" cy="11" r="7.5" />
@@ -76,7 +77,7 @@
       <div class="footer-newsletter">
         <div class="footer-eyebrow">PRIVATE CLIENTELE</div>
         <div class="footer-newsletter-title">JOIN OUR LIST</div>
-        <div class="footer-newsletter-sub">early access, exclusive 3D drops &amp; VIP rewards.</div>
+        <div class="footer-newsletter-sub">early access, exclusive New Year drops &amp; VIP rewards.</div>
         <form class="newsletter-form" id="newsletterForm">
           <input type="email" id="newsletterEmail" placeholder="your@email.com" required />
           <button type="submit" aria-label="Subscribe">&rarr;</button>
@@ -85,20 +86,22 @@
       </div>
 
       <div class="footer-brand-note">
-        <div class="footer-eyebrow">CONTACT</div>
+        <div class="footer-eyebrow">CONTACT &amp; SOCIAL MEDIA</div>
+        <p id="footerPhoneText">WhatsApp / Orders: <a href="https://wa.me/201132886723" target="_blank" rel="noopener noreferrer" style="color:var(--champagne-bright);text-decoration:underline;">01132886723</a></p>
         <p id="footerContactText">support@winstore.eg</p>
+        <div class="footer-social-row" id="footerSocialLinks"></div>
       </div>
     </div>
 
     <div class="footer-meta-row">
-      <div id="footerCopyright">&copy; 2026 WIN STORE</div>
+      <div id="footerCopyright">&copy; 2027 WIN STORE</div>
       <div class="footer-links">
         <button type="button" data-policy="privacy">Privacy policy</button>
         <button type="button" data-policy="refund">Refund policy</button>
         <button type="button" data-policy="terms">Terms of service</button>
         <button type="button" data-policy="contact">Contact information</button>
         <button type="button" data-policy="shipping">Shipping policy</button>
-        <a href="admin.html" class="footer-dash-link">Dashboard (لوحة التحكم)</a>
+        <a href="admin.html" class="footer-dash-link">لوحة التحكم</a>
       </div>
     </div>
 
@@ -130,6 +133,7 @@
         <div class="menu-sublinks" id="drawerWinterSub">
           <a href="#/collections/full-sets" data-route="/collections/full-sets">FULL SETS</a>
           <a href="#/collections/sweat-pants" data-route="/collections/sweat-pants">WIDE LEG SWEATPANTS</a>
+          <a href="#/products/double-zip-up-box-fit" data-route="/products/double-zip-up-box-fit">Double Zip-Up Box Fit</a>
           <a href="#/products/quarter-zip-sweatshirt" data-route="/products/quarter-zip-sweatshirt">Quarter-zip Oversized</a>
           <a href="#/products/boxfit-crewneck" data-route="/products/boxfit-crewneck">Boxfit Crewneck</a>
           <a href="#/products/oversized-crewneck" data-route="/products/oversized-crewneck">Oversize Crewneck</a>
@@ -138,7 +142,6 @@
         </div>
       </div>
       <a href="#/pages/our-branch" data-route="/pages/our-branch" class="menu-drawer-link">OUR BRANCH</a>
-      <a href="admin.html" class="menu-drawer-link" style="margin-top:10px;padding-top:14px;border-top:1px solid #e5e5e5;">DASHBOARD / لوحة التحكم</a>
     </div>
   </aside>
 
@@ -185,9 +188,16 @@
     <div class="modal-card" id="modalCard"></div>
   </div>
 
+  <a href="https://wa.me/201132886723" target="_blank" rel="noopener noreferrer" class="wa-float-btn" id="waFloatBtn" aria-label="Order via WhatsApp">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.9-4.44 9.9-9.9 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.07c-.24.68-1.41 1.3-1.95 1.38-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5-4.37-5.15-4.57-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.61-.38.81-.38h.58c.19 0 .44-.07.69.53.25.6.86 2.09.94 2.24.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.32-.13.63.18.3.79 1.3 1.7 2.1 1.17 1.04 2.16 1.37 2.46 1.52.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.22.57.35.08.13.08.73-.16 1.41z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
   <div class="toast" id="toastEl"></div>
 
-  <script src="js/api-client.js?v=10"></script>
-  <script src="js/store.js?v=10"></script>
+  <script src="js/api-client.js?v=11"></script>
+  <script src="js/store.js?v=11"></script>
 </body>
 </html>
