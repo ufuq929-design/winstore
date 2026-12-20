@@ -19,7 +19,7 @@
                      "shippingTimeShort":  "SHIPPING TAKES FROM 2 TO 6 WORKING DAYS",
                      "shippingPolicy":  "يتم الشحن خلال 3 إلى 5 أيام عمل، ويتم التواصل معكم هاتفياً لتأكيد الطلب قبل الشحن.\nShipping takes place within 3 to 5 business days, and you will be contacted by phone to confirm the order before shipping.",
                      "returnsPolicy":  "معاك 14 يوم من يوم استلام الطلب لو حابب ترجّع القطعة. خلال الفترة دي تقدر تشوفها براحتك وتتأكد إنها مناسبة ليك، وبعد انتهاء الـ 14 يوم للأسف مش هنقدر نقبل أي طلب استرجاع.\nلازم القطعة تكون بنفس حالتها الأصلية: مش ملبوسة ولا مستخدمة، عليها كل التيكيتات، وفي تغليفها الأصلي.\nبيتم دفع مصاريف الشحن مرة أخرى في حالة الاستبدال أو الاسترجاع.\nطلبات الاسترجاع بتتقدّم من خلال حسابنا على إنستجرام فقط.",
-                     "shippingFee":  75,
+                     "shippingFee":  90,
                      "freeShippingAbove":  2000,
                      "adminPin":  "",
                      "logoUrl":  "images/winstore-logo.png",
@@ -1686,5 +1686,5 @@
                             "createdAt":  "2026-12-01T10:00:00Z"
                         }
                     ],
-    "dataVersion":  12
+    "dataVersion":  13
 }
