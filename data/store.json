@@ -4,15 +4,15 @@
                      "storeNameAr":  "وين ستور",
                      "currency":  "LE",
                      "currencyCode":  "EGP",
-                     "announcementText":  "WIN STORE · BLANK SEASON 27 JUST BEGUN · 480GSM HEAVYWEIGHT ESSENTIALS · FREE SHIPPING OVER LE 2,000",
-                     "heroSubtitle":  "WIN STORE ATELIER · WINTER 27",
+                     "announcementText":  "HAPPY NEW YEAR 2027 · EGP 50 OFF ALL PIECES · FREE SHIPPING OVER LE 2,000",
+                     "heroSubtitle":  "WIN STORE ATELIER · NEW YEAR 2027",
                      "heroTitle":  "MADE TO BE YOURS",
                      "heroCtaText":  "SHOP NOW",
                      "heroCtaLink":  "#/collections/winter-27",
                      "heroRatingText":  "Loved by 20,000+ customers",
                      "heroRatingScore":  "4.8",
                      "heroImage":  "images/hero-lookbook.jpg",
-                     "contactPhone":  "",
+                     "contactPhone":  "01132886723",
                      "contactEmail":  "support@winstore.eg",
                      "contactAddress":  "",
                      "instagramHandle":  "@winstore.eg",
@@ -23,7 +23,11 @@
                      "freeShippingAbove":  2000,
                      "adminPin":  "",
                      "logoUrl":  "images/winstore-logo.png",
-                     "instaPayPhone":  "01011977304"
+                     "instaPayPhone":  "01011977304",
+                     "whatsappPhone":  "01132886723",
+                     "tiktokUrl":  "https://www.tiktok.com/@winstore.eg?_r=1\u0026_t=ZS-9CMVZGYh9vO",
+                     "facebookUrl":  "https://www.facebook.com/share/1FkoyL9Fk2/",
+                     "instagramUrl":  "https://www.instagram.com/winstore.eg?bqrl=MXV4dDMzNGV1NmF5aw=="
                  },
     "collections":  [
                         {
@@ -99,13 +103,82 @@
                     ],
     "products":  [
                      {
+                         "id":  "prod-23",
+                         "slug":  "double-zip-up-box-fit",
+                         "name":  "DOUBLE ZIP-UP BOX FIT",
+                         "price":  800,
+                         "compareAtPrice":  850,
+                         "badge":  "NEW YEAR DROP",
+                         "stock":  15,
+                         "lowStockThreshold":  5,
+                         "collections":  [
+                                             "best-seller",
+                                             "hoodies",
+                                             "winter-27"
+                                         ],
+                         "description":  "Heavyweight double-zip boxy fit hoodie crafted from 480GSM fleece with structured cropped silhouette and two-way metal zipper.",
+                         "fitGuide":  "Male: 187 cm | Size: L — Female: 160 cm | Size: M",
+                         "sizes":  [
+                                       "M",
+                                       "L",
+                                       "XL",
+                                       "XXL"
+                                   ],
+                         "colors":  [
+                                        {
+                                            "name":  "Black",
+                                            "hex":  "#000000",
+                                            "image":  "images/variants/prod-23-black.png"
+                                        },
+                                        {
+                                            "name":  "Light grey",
+                                            "hex":  "#A8A3A3",
+                                            "image":  "images/variants/prod-23-light-grey.png"
+                                        },
+                                        {
+                                            "name":  "Burgundy",
+                                            "hex":  "#800020",
+                                            "image":  "images/variants/prod-23-burgundy.png"
+                                        }
+                                    ],
+                         "images":  [
+                                        "images/variants/prod-23-black.png",
+                                        "images/variants/prod-23-light-grey.png",
+                                        "images/variants/prod-23-burgundy.png",
+                                        "images/variants/prod-23-back.png"
+                                    ],
+                         "sizeChart":  [
+                                           {
+                                               "size":  "M",
+                                               "chest":  "59 cm",
+                                               "length":  "66 cm"
+                                           },
+                                           {
+                                               "size":  "L",
+                                               "chest":  "61 cm",
+                                               "length":  "68 cm"
+                                           },
+                                           {
+                                               "size":  "XL",
+                                               "chest":  "63 cm",
+                                               "length":  "70 cm"
+                                           },
+                                           {
+                                               "size":  "XXL",
+                                               "chest":  "65 cm",
+                                               "length":  "72 cm"
+                                           }
+                                       ],
+                         "sizeChartImage":  "images/size-charts/sc-boxfit-hoodie.png"
+                     },
+                     {
                          "id":  "prod-1",
                          "slug":  "oversized-hoodie",
                          "name":  "OVERSIZED HOODIE",
-                         "price":  700,
+                         "price":  650,
                          "compareAtPrice":  null,
                          "badge":  "",
-                         "stock":  42,
+                         "stock":  18,
                          "lowStockThreshold":  8,
                          "collections":  [
                                              "best-seller",
@@ -278,7 +351,7 @@
                          "id":  "prod-2",
                          "slug":  "oversized-crewneck",
                          "name":  "OVERSIZED CREWNECK",
-                         "price":  650,
+                         "price":  600,
                          "compareAtPrice":  null,
                          "badge":  "",
                          "stock":  28,
@@ -370,7 +443,7 @@
                          "id":  "prod-3",
                          "slug":  "boxfit-crewneck",
                          "name":  "BOXFIT CREWNECK",
-                         "price":  650,
+                         "price":  600,
                          "compareAtPrice":  null,
                          "badge":  "",
                          "stock":  5,
@@ -450,7 +523,7 @@
                          "id":  "prod-4",
                          "slug":  "boxfit-hoodie",
                          "name":  "BOXFIT HOODIE",
-                         "price":  700,
+                         "price":  650,
                          "compareAtPrice":  null,
                          "badge":  "",
                          "stock":  19,
@@ -554,7 +627,7 @@
                          "id":  "prod-5",
                          "slug":  "oversized-hoodie-full-set",
                          "name":  "OVERSIZED HOODIE - FULL SET",
-                         "price":  1300,
+                         "price":  1250,
                          "compareAtPrice":  1450,
                          "badge":  "SALE",
                          "stock":  14,
@@ -639,7 +712,7 @@
                          "id":  "prod-6",
                          "slug":  "wide-leg-sweatpants",
                          "name":  "COTTON WIDE LEG PANTS",
-                         "price":  750,
+                         "price":  700,
                          "compareAtPrice":  null,
                          "badge":  "",
                          "stock":  24,
@@ -723,7 +796,7 @@
                          "id":  "prod-10",
                          "slug":  "keep-growing-oversized",
                          "name":  "KEEP GROWING - OVERSIZED",
-                         "price":  650,
+                         "price":  600,
                          "compareAtPrice":  750,
                          "badge":  "SALE",
                          "stock":  12,
@@ -783,7 +856,7 @@
                          "id":  "prod-11",
                          "slug":  "mission-done-boxfit",
                          "name":  "MISSION DONE - BOXFIT",
-                         "price":  500,
+                         "price":  450,
                          "compareAtPrice":  750,
                          "badge":  "SALE",
                          "stock":  9,
@@ -843,7 +916,7 @@
                          "id":  "prod-12",
                          "slug":  "all-eyes-on-me-oversized",
                          "name":  "ALL EYES ON ME - OVERSIZED",
-                         "price":  500,
+                         "price":  450,
                          "compareAtPrice":  750,
                          "badge":  "SALE",
                          "stock":  4,
@@ -903,7 +976,7 @@
                          "id":  "prod-13",
                          "slug":  "quarter-zip-sweatshirt",
                          "name":  "QUARTER-ZIP OVERSIZED",
-                         "price":  600,
+                         "price":  550,
                          "compareAtPrice":  750,
                          "badge":  "SALE",
                          "stock":  20,
@@ -989,7 +1062,7 @@
                          "id":  "prod-14",
                          "slug":  "box-fit-hoodie-full-set",
                          "name":  "BOX FIT HOODIE - FULL SET",
-                         "price":  1300,
+                         "price":  1250,
                          "compareAtPrice":  1450,
                          "badge":  "SALE",
                          "stock":  20,
@@ -1068,7 +1141,7 @@
                          "id":  "prod-15",
                          "slug":  "box-fit-crewneck-full-set",
                          "name":  "BOX FIT CREWNECK - FULL SET",
-                         "price":  1250,
+                         "price":  1200,
                          "compareAtPrice":  1400,
                          "badge":  "SALE",
                          "stock":  20,
@@ -1147,7 +1220,7 @@
                          "id":  "prod-16",
                          "slug":  "oversized-crewneck-full-set",
                          "name":  "OVERSIZED CREWNECK - FULL SET",
-                         "price":  1250,
+                         "price":  1200,
                          "compareAtPrice":  1400,
                          "badge":  "SALE",
                          "stock":  20,
@@ -1250,7 +1323,7 @@
                          "id":  "prod-17",
                          "slug":  "future-in-artist-oversized",
                          "name":  "FUTURE IN ARTIST - OVERSIZED",
-                         "price":  650,
+                         "price":  600,
                          "compareAtPrice":  750,
                          "badge":  "SALE",
                          "stock":  20,
@@ -1311,7 +1384,7 @@
                          "id":  "prod-18",
                          "slug":  "artist-boxfit",
                          "name":  "ARTIST - BOXFIT",
-                         "price":  500,
+                         "price":  450,
                          "compareAtPrice":  750,
                          "badge":  "SALE",
                          "stock":  20,
@@ -1371,7 +1444,7 @@
                          "id":  "prod-19",
                          "slug":  "we-are-artist-oversized",
                          "name":  "WE ARE ARTIST - OVERSIZED",
-                         "price":  500,
+                         "price":  450,
                          "compareAtPrice":  750,
                          "badge":  "SALE",
                          "stock":  20,
@@ -1425,7 +1498,7 @@
                          "id":  "prod-20",
                          "slug":  "girls-dont-cry-baby-tee",
                          "name":  "GIRLS DON\u0027T CRY - BABY TEE",
-                         "price":  350,
+                         "price":  300,
                          "compareAtPrice":  600,
                          "badge":  "SALE",
                          "stock":  20,
@@ -1478,7 +1551,7 @@
                          "id":  "prod-21",
                          "slug":  "morning-feast-ringer-baby-tee",
                          "name":  "MORNING FEAST - RINGER BABY TEE",
-                         "price":  350,
+                         "price":  300,
                          "compareAtPrice":  700,
                          "badge":  "SALE",
                          "stock":  20,
@@ -1531,7 +1604,7 @@
                          "id":  "prod-22",
                          "slug":  "lucky-love-baby-tee",
                          "name":  "LUCKY LOVE - BABY TEE",
-                         "price":  350,
+                         "price":  300,
                          "compareAtPrice":  600,
                          "badge":  "SALE",
                          "stock":  20,
@@ -1613,5 +1686,5 @@
                             "createdAt":  "2026-12-01T10:00:00Z"
                         }
                     ],
-    "dataVersion":  10
+    "dataVersion":  12
 }
