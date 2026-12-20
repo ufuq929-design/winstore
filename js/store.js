@@ -1110,7 +1110,7 @@
     const s = state.store?.settings || {};
     const subtotal = state.cart.reduce((sum, i) => sum + Number(i.price) * Number(i.qty), 0);
     const freeAbove = Number(s.freeShippingAbove || 2000);
-    const shipping = subtotal >= freeAbove ? 0 : Number(s.shippingFee ?? 75);
+    const shipping = subtotal >= freeAbove ? 0 : Number(s.shippingFee ?? 90);
     const total = subtotal + shipping;
 
     openModal(`
@@ -1126,7 +1126,7 @@
           </div>
         `).join('')}
         <div style="border-top:1px solid #ddd;margin-top:8px;padding-top:8px;display:flex;justify-content:space-between;">
-          <span>Shipping</span>
+          <span>Shipping (All Governorates / لكل المحافظات)</span>
           <span>${shipping === 0 ? 'FREE' : fmtPrice(shipping)}</span>
         </div>
         <div style="display:flex;justify-content:space-between;font-size:15px;font-weight:800;margin-top:6px;">
@@ -1141,11 +1141,32 @@
         <div class="form-field">
           <label>Governorate / المحافظة</label>
           <select id="coGov">
-            <option value="Cairo">Cairo (القاهرة)</option>
-            <option value="Giza">Giza (الجيزة)</option>
-            <option value="Alexandria">Alexandria (الإسكندرية)</option>
-            <option value="Delta">Delta Governorates</option>
-            <option value="Upper Egypt">Upper Egypt / Canal</option>
+            <option value="Cairo (القاهرة)">Cairo (القاهرة)</option>
+            <option value="Giza (الجيزة)">Giza (الجيزة)</option>
+            <option value="Alexandria (الإسكندرية)">Alexandria (الإسكندرية)</option>
+            <option value="Qalyubia (القليوبية)">Qalyubia (القليوبية)</option>
+            <option value="Dakahlia (الدقهلية)">Dakahlia (الدقهلية)</option>
+            <option value="Sharqia (الشرقية)">Sharqia (الشرقية)</option>
+            <option value="Gharbia (الغربية)">Gharbia (الغربية)</option>
+            <option value="Monufia (المنوفية)">Monufia (المنوفية)</option>
+            <option value="Beheira (البحيرة)">Beheira (البحيرة)</option>
+            <option value="Kafr El Sheikh (كفر الشيخ)">Kafr El Sheikh (كفر الشيخ)</option>
+            <option value="Damietta (دمياط)">Damietta (دمياط)</option>
+            <option value="Port Said (بورسعيد)">Port Said (بورسعيد)</option>
+            <option value="Ismailia (الإسماعيلية)">Ismailia (الإسماعيلية)</option>
+            <option value="Suez (السويس)">Suez (السويس)</option>
+            <option value="Fayoum (الفيوم)">Fayoum (الفيوم)</option>
+            <option value="Beni Suef (بني سويف)">Beni Suef (بني سويف)</option>
+            <option value="Minya (المنيا)">Minya (المنيا)</option>
+            <option value="Assiut (أسيوط)">Assiut (أسيوط)</option>
+            <option value="Sohag (سوهاج)">Sohag (سوهاج)</option>
+            <option value="Qena (قنا)">Qena (قنا)</option>
+            <option value="Luxor (الأقصر)">Luxor (الأقصر)</option>
+            <option value="Aswan (أسوان)">Aswan (أسوان)</option>
+            <option value="Red Sea (البحر الأحمر)">Red Sea (البحر الأحمر)</option>
+            <option value="Matrouh (مطروح)">Matrouh (مطروح)</option>
+            <option value="New Valley (الوادي الجديد)">New Valley (الوادي الجديد)</option>
+            <option value="Sinai (سيناء)">North / South Sinai (سيناء)</option>
           </select>
         </div>
         <div class="form-field"><label>Detailed Address / العنوان بالتفصيل</label><input type="text" id="coAddress" required placeholder="Street, Building, Floor" /></div>

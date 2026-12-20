@@ -789,7 +789,7 @@
         </div>
         <div class="form-grid-2">
           <div class="field"><label>Currency Symbol (e.g. LE)</label><input type="text" id="stCur" value="${esc(s.currency || 'LE')}" /></div>
-          <div class="field"><label>Shipping Fee (${esc(s.currency || 'LE')})</label><input type="number" id="stShipFee" value="${esc(s.shippingFee ?? 75)}" /></div>
+          <div class="field"><label>Shipping Fee (${esc(s.currency || 'LE')})</label><input type="number" id="stShipFee" value="${esc(s.shippingFee ?? 90)}" /></div>
         </div>
         <div class="field"><label>Announcement Bar Text</label><input type="text" id="stAnn" value="${esc(s.announcementText || '')}" /></div>
         <div class="form-grid-2">
