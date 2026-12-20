@@ -1072,7 +1072,7 @@
 
     body.innerHTML = `
       <div class="search-chips">
-        ${['hoodie', 'crewneck', 'boxfit', 't-shirt'].map(term => `
+        ${['hoodie', 'crewneck', 'boxfit', 'full set'].map(term => `
           <button type="button" class="search-chip" data-search-term="${term}">${term}</button>
         `).join('')}
         ${collections.slice(0, 4).map(c => `
