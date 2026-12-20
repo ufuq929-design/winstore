@@ -973,92 +973,6 @@
                          "sizeChartImage":  "images/size-charts/sc-oversize-shirt.png"
                      },
                      {
-                         "id":  "prod-13",
-                         "slug":  "quarter-zip-sweatshirt",
-                         "name":  "QUARTER-ZIP OVERSIZED",
-                         "price":  550,
-                         "compareAtPrice":  750,
-                         "badge":  "SALE",
-                         "stock":  20,
-                         "lowStockThreshold":  5,
-                         "collections":  [
-                                             "hoodies",
-                                             "winter-27",
-                                             "best-seller"
-                                         ],
-                         "description":  "Heavyweight 100% Egyptian combed cotton streetwear silhouette crafted for everyday comfort and structure.",
-                         "fitGuide":  "Male: 187 cm | Size: L — Female: 162 cm | Size: M",
-                         "sizes":  [
-                                       "M",
-                                       "L",
-                                       "XL",
-                                       "2XL"
-                                   ],
-                         "colors":  [
-                                        {
-                                            "name":  "Burgundy",
-                                            "hex":  "#4D111D",
-                                            "image":  "images/variants/prod-13-burgundy.jpg"
-                                        },
-                                        {
-                                            "name":  "Black",
-                                            "hex":  "#111111",
-                                            "image":  "images/variants/prod-13-black.png"
-                                        },
-                                        {
-                                            "name":  "Brown",
-                                            "hex":  "#4B3429",
-                                            "image":  "images/variants/prod-13-brown.png"
-                                        },
-                                        {
-                                            "name":  "Light Grey",
-                                            "hex":  "#C4C4C6",
-                                            "image":  "images/variants/prod-13-light-grey.png"
-                                        },
-                                        {
-                                            "name":  "Pink",
-                                            "hex":  "#EABEC7",
-                                            "image":  "images/variants/prod-13-pink.png"
-                                        },
-                                        {
-                                            "name":  "White",
-                                            "hex":  "#F4F4F0",
-                                            "image":  "images/variants/prod-13-white.png"
-                                        }
-                                    ],
-                         "images":  [
-                                        "images/variants/prod-13-burgundy.jpg",
-                                        "images/variants/prod-13-black.png",
-                                        "images/variants/prod-13-brown.png",
-                                        "images/variants/prod-13-light-grey.png",
-                                        "images/variants/prod-13-pink.png",
-                                        "images/variants/prod-13-white.png"
-                                    ],
-                         "sizeChartImage":  "images/size-charts/sc-oversized-hoodie.jpg",
-                         "sizeChart":  [
-                                           {
-                                               "chest":  "60 cm",
-                                               "size":  "M",
-                                               "length":  "72 cm"
-                                           },
-                                           {
-                                               "chest":  "62 cm",
-                                               "size":  "L",
-                                               "length":  "74 cm"
-                                           },
-                                           {
-                                               "chest":  "64 cm",
-                                               "size":  "XL",
-                                               "length":  "75 cm"
-                                           },
-                                           {
-                                               "chest":  "66 cm",
-                                               "size":  "2XL",
-                                               "length":  "78 cm"
-                                           }
-                                       ]
-                     },
-                     {
                          "id":  "prod-14",
                          "slug":  "box-fit-hoodie-full-set",
                          "name":  "BOX FIT HOODIE - FULL SET",
@@ -1686,5 +1600,5 @@
                             "createdAt":  "2026-12-01T10:00:00Z"
                         }
                     ],
-    "dataVersion":  14
+    "dataVersion":  15
 }
