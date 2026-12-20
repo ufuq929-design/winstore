@@ -4,8 +4,8 @@
                      "storeNameAr":  "وين ستور",
                      "currency":  "LE",
                      "currencyCode":  "EGP",
-                     "announcementText":  "HAPPY NEW YEAR 2027 · EGP 50 OFF ALL PIECES · FREE SHIPPING OVER LE 2,000",
-                     "heroSubtitle":  "WIN STORE ATELIER · NEW YEAR 2027",
+                     "announcementText":  "MERRY CHRISTMAS \u0026 HAPPY NEW YEAR 2027 · LE 50 OFF ALL PIECES · LE 90 SHIPPING",
+                     "heroSubtitle":  "WIN STORE ATELIER · CHRISTMAS \u0026 NEW YEAR 27",
                      "heroTitle":  "MADE TO BE YOURS",
                      "heroCtaText":  "SHOP NOW",
                      "heroCtaLink":  "#/collections/winter-27",
@@ -1686,5 +1686,5 @@
                             "createdAt":  "2026-12-01T10:00:00Z"
                         }
                     ],
-    "dataVersion":  13
+    "dataVersion":  14
 }
