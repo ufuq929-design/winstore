@@ -109,7 +109,7 @@
 
     const s = state.store.settings || {};
     document.getElementById('dashBrandAr').textContent = s.storeNameAr || 'وين ستور';
-    document.getElementById('dashBrandEn').textContent = `${s.storeName || 'WIN STORE'} · ADMIN`;
+    document.getElementById('dashBrandEn').textContent = `${s.storeName || 'WIN STORE'}`;
     const logoEl = document.getElementById('dashLogoImg');
     if (logoEl) logoEl.src = asset(s.logoUrl || 'images/winstore-logo.png');
 
@@ -807,10 +807,18 @@
           </div>
         </div>
         <div class="form-grid-2">
-          <div class="field"><label>Contact Phone</label><input type="text" id="stPhone" value="${esc(s.contactPhone || '')}" /></div>
+          <div class="field"><label>Contact Phone / WhatsApp</label><input type="text" id="stPhone" value="${esc(s.whatsappPhone || s.contactPhone || '01132886723')}" /></div>
           <div class="field"><label>Contact Email</label><input type="email" id="stEmail" value="${esc(s.contactEmail || '')}" /></div>
         </div>
-        <div class="field"><label>${state.lang === 'ar' ? 'رقم حساب انستا باي (InstaPay)' : 'InstaPay Phone / Account'}</label><input type="text" id="stInstaPay" value="${esc(s.instaPayPhone || '01011977304')}" /></div>
+        <div class="form-grid-2">
+          <div class="field"><label>${state.lang === 'ar' ? 'رقم واتساب استلام الطلبات' : 'Order WhatsApp Phone'}</label><input type="text" id="stWaPhone" value="${esc(s.whatsappPhone || '01132886723')}" /></div>
+          <div class="field"><label>${state.lang === 'ar' ? 'رقم حساب انستا باي (InstaPay)' : 'InstaPay Phone / Account'}</label><input type="text" id="stInstaPay" value="${esc(s.instaPayPhone || '01011977304')}" /></div>
+        </div>
+        <div class="form-grid-2">
+          <div class="field"><label>TikTok URL</label><input type="url" id="stTiktok" value="${esc(s.tiktokUrl || '')}" /></div>
+          <div class="field"><label>Facebook URL</label><input type="url" id="stFacebook" value="${esc(s.facebookUrl || '')}" /></div>
+        </div>
+        <div class="field"><label>Instagram URL</label><input type="url" id="stInstagram" value="${esc(s.instagramUrl || '')}" /></div>
         <div class="field"><label>Branch Address</label><input type="text" id="stAddr" value="${esc(s.contactAddress || '')}" /></div>
         <div class="field"><label>Shipping Policy</label><textarea id="stShipPol" rows="3">${esc(s.shippingPolicy || '')}</textarea></div>
         <div class="field"><label>Returns & Exchanges Policy</label><textarea id="stRetPol" rows="4">${esc(s.returnsPolicy || '')}</textarea></div>
@@ -852,8 +860,12 @@
         heroCtaText: document.getElementById('stHeroCta').value.trim(),
         heroImage: document.getElementById('stHeroImg').value.trim(),
         contactPhone: document.getElementById('stPhone').value.trim(),
+        whatsappPhone: document.getElementById('stWaPhone').value.trim(),
         contactEmail: document.getElementById('stEmail').value.trim(),
         instaPayPhone: document.getElementById('stInstaPay').value.trim(),
+        tiktokUrl: document.getElementById('stTiktok').value.trim(),
+        facebookUrl: document.getElementById('stFacebook').value.trim(),
+        instagramUrl: document.getElementById('stInstagram').value.trim(),
         contactAddress: document.getElementById('stAddr').value.trim(),
         shippingPolicy: document.getElementById('stShipPol').value.trim(),
         returnsPolicy: document.getElementById('stRetPol').value.trim(),

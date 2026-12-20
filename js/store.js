@@ -21,13 +21,17 @@
       imgIdx: 0,
       color: '',
       size: '',
-      qty: 1,
-      mode3d: true,
-      rotX: -4,
-      rotY: 10,
-      zoom: 1
+      qty: 1
     }
   };
+
+  function toWaNumber(phone) {
+    const digits = String(phone || '01132886723').replace(/\D+/g, '');
+    if (!digits) return '201132886723';
+    if (digits.startsWith('20')) return digits;
+    if (digits.startsWith('0')) return '2' + digits;
+    return '20' + digits;
+  }
 
   function loadCart() {
     try { return JSON.parse(localStorage.getItem(CART_KEY) || '[]'); } catch { return []; }
@@ -73,20 +77,54 @@
     const s = state.store.settings || {};
     const nameEn = s.storeName || 'WIN STORE';
     const logoUrl = asset(s.logoUrl || 'images/winstore-logo.png');
-    document.title = `${nameEn} — Luxury 3D Streetwear Flagship`;
+    document.title = `${nameEn} — Luxury Streetwear Flagship`;
 
     const track = document.getElementById('announcementTrack');
-    const ann = esc(s.announcementText || 'WIN STORE · BLANK SEASON 27 JUST BEGUN');
+    const ann = esc(s.announcementText || 'HAPPY NEW YEAR 2027 · EGP 50 OFF ALL PIECES');
     track.innerHTML = `<span>${ann}</span><span>${ann}</span><span>${ann}</span>`;
 
     document.getElementById('headerLogoImg').src = logoUrl;
     document.getElementById('drawerLogoImg').src = logoUrl;
     document.getElementById('footerLogoImg').src = logoUrl;
-    document.getElementById('footerCopyright').textContent = `© 2026 ${nameEn}`;
+    document.getElementById('footerCopyright').textContent = `© 2027 ${nameEn}`;
     const addrEl = document.getElementById('footerAddressText');
     if (addrEl) addrEl.textContent = s.contactAddress || '';
     const contactEl = document.getElementById('footerContactText');
     if (contactEl) contactEl.textContent = s.contactEmail || '';
+
+    const waRaw = s.whatsappPhone || s.contactPhone || '01132886723';
+    const waHref = `https://wa.me/${toWaNumber(waRaw)}`;
+    const phoneEl = document.getElementById('footerPhoneText');
+    if (phoneEl) {
+      phoneEl.innerHTML = `WhatsApp / Orders: <a href="${esc(waHref)}" target="_blank" rel="noopener noreferrer" style="color:var(--champagne-bright);text-decoration:underline;">${esc(waRaw)}</a>`;
+    }
+    const waFloat = document.getElementById('waFloatBtn');
+    if (waFloat) waFloat.href = waHref;
+
+    const socialWrap = document.getElementById('footerSocialLinks');
+    if (socialWrap) {
+      const tiktok = s.tiktokUrl || 'https://www.tiktok.com/@winstore.eg?_r=1&_t=ZS-9CMVZGYh9vO';
+      const facebook = s.facebookUrl || 'https://www.facebook.com/share/1FkoyL9Fk2/';
+      const instagram = s.instagramUrl || 'https://www.instagram.com/winstore.eg?bqrl=MXV4dDMzNGV1NmF5aw==';
+      socialWrap.innerHTML = `
+        <a href="${esc(tiktok)}" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="TikTok">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.71a8.21 8.21 0 0 0 4.76 1.52V6.78a4.84 4.84 0 0 1-1-.09z"/></svg>
+          <span>TikTok</span>
+        </a>
+        <a href="${esc(facebook)}" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Facebook">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.13 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99C18.34 21.13 22 16.99 22 12z"/></svg>
+          <span>Facebook</span>
+        </a>
+        <a href="${esc(instagram)}" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Instagram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          <span>Instagram</span>
+        </a>
+        <a href="${esc(waHref)}" target="_blank" rel="noopener noreferrer" class="social-pill social-pill-wa" aria-label="WhatsApp">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.9-4.44 9.9-9.9 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.07c-.24.68-1.41 1.3-1.95 1.38-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5-4.37-5.15-4.57-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.61-.38.81-.38h.58c.19 0 .44-.07.69.53.25.6.86 2.09.94 2.24.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.32-.13.63.18.3.79 1.3 1.7 2.1 1.17 1.04 2.16 1.37 2.46 1.52.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.22.57.35.08.13.08.73-.16 1.41z"/></svg>
+          <span>${esc(waRaw)}</span>
+        </a>
+      `;
+    }
   }
 
   function getCurrentRoute() {
@@ -171,14 +209,13 @@
     const colors = Array.isArray(p.colors) ? p.colors : [];
 
     return `
-      <article class="product-card" data-tilt-card data-card-id="${esc(p.id)}" data-selected-color="${esc(firstColor ? firstColor.name : 'Default')}" data-selected-img="${esc(img)}">
+      <article class="product-card" data-card-id="${esc(p.id)}" data-selected-color="${esc(firstColor ? firstColor.name : 'Default')}" data-selected-img="${esc(img)}">
         <div class="product-card-inner">
           <div class="product-media">
             ${badgeText ? `<span class="product-badge ${isSoldOut ? 'soldout' : ''}">${esc(badgeText)}</span>` : ''}
             <a href="#/products/${esc(p.slug)}" data-route="/products/${esc(p.slug)}" style="display:block;width:100%;height:100%;">
               <img class="card-main-img" src="${esc(img)}" alt="${esc(p.name)}" loading="lazy" />
             </a>
-            <div class="card-glare"></div>
             ${!isSoldOut ? `<button type="button" class="quick-add-btn" data-quick-add="${esc(p.id)}" title="Quick Add">+</button>` : ''}
           </div>
           <div class="product-info">
@@ -205,35 +242,55 @@
     `;
   }
 
-  function bindCard3DTilt(root) {
-    root.querySelectorAll('[data-tilt-card]').forEach(card => {
-      const inner = card.querySelector('.product-card-inner');
-      const glare = card.querySelector('.card-glare');
-      if (!inner) return;
-      card.addEventListener('mousemove', e => {
-        const rect = card.getBoundingClientRect();
-        const px = (e.clientX - rect.left) / rect.width;
-        const py = (e.clientY - rect.top) / rect.height;
-        const rx = (0.5 - py) * 11;
-        const ry = (px - 0.5) * 11;
-        inner.style.transform = `rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg) translateY(-4px)`;
-        if (glare) {
-          glare.style.setProperty('--gx', `${(px * 100).toFixed(1)}%`);
-          glare.style.setProperty('--gy', `${(py * 100).toFixed(1)}%`);
-        }
-      });
-      card.addEventListener('mouseleave', () => {
-        inner.style.transform = 'rotateX(0deg) rotateY(0deg) translateY(0px)';
-      });
-    });
+  function startNewYearSnow() {
+    const canvas = document.getElementById('nySnowCanvas');
+    if (!canvas || canvas._running) return;
+    canvas._running = true;
+    const ctx = canvas.getContext('2d');
+    let w = 0, h = 0;
+
+    function resize() {
+      w = canvas.width = window.innerWidth;
+      h = canvas.height = window.innerHeight;
+    }
+    resize();
+    window.addEventListener('resize', resize, { passive: true });
+
+    const flakes = Array.from({ length: 42 }, (_, idx) => ({
+      x: Math.random() * w,
+      y: Math.random() * h,
+      r: Math.random() * 2.1 + 0.8,
+      vy: Math.random() * 0.65 + 0.25,
+      vx: (Math.random() - 0.5) * 0.35,
+      gold: idx % 4 === 0,
+      alpha: Math.random() * 0.45 + 0.18
+    }));
+
+    function draw() {
+      ctx.clearRect(0, 0, w, h);
+      for (const f of flakes) {
+        f.y += f.vy;
+        f.x += f.vx + Math.sin(f.y * 0.015) * 0.22;
+        if (f.y > h + 8) { f.y = -8; f.x = Math.random() * w; }
+        if (f.x > w + 8) f.x = -8;
+        if (f.x < -8) f.x = w + 8;
+        ctx.fillStyle = f.gold
+          ? `rgba(234, 219, 195, ${f.alpha})`
+          : `rgba(255, 255, 255, ${f.alpha * 0.8})`;
+        ctx.beginPath();
+        ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      requestAnimationFrame(draw);
+    }
+    requestAnimationFrame(draw);
   }
 
-  function startHero3DCanvas() {
+  function startHeroAmbientCanvas() {
     const canvas = document.getElementById('hero3dCanvas');
     if (!canvas) return;
     const ctx = canvas.getContext('2d');
     let w = 0, h = 0;
-    let mouseX = 0, mouseY = 0;
 
     function resize() {
       w = canvas.width = canvas.offsetWidth || window.innerWidth;
@@ -241,70 +298,30 @@
     }
     resize();
     window.addEventListener('resize', resize, { passive: true });
-    window.addEventListener('mousemove', e => {
-      mouseX = (e.clientX / window.innerWidth - 0.5) * 0.8;
-      mouseY = (e.clientY / window.innerHeight - 0.5) * 0.8;
-    }, { passive: true });
 
-    const oct = [[0, -1.35, 0], [1, 0, 0], [0, 0, 1], [-1, 0, 0], [0, 0, -1], [0, 1.35, 0]];
-    const edges = [[0,1],[0,2],[0,3],[0,4],[5,1],[5,2],[5,3],[5,4],[1,2],[2,3],[3,4],[4,1]];
-    const particles = Array.from({ length: 65 }, () => ({
-      x: (Math.random() - 0.5) * 4.5,
-      y: (Math.random() - 0.5) * 3.0,
-      z: (Math.random() - 0.5) * 3.0 + 2.5,
-      r: Math.random() * 1.8 + 0.6,
-      s: Math.random() * 0.004 + 0.001
+    const sparks = Array.from({ length: 55 }, () => ({
+      x: Math.random(),
+      y: Math.random(),
+      r: Math.random() * 2.2 + 0.7,
+      speed: Math.random() * 0.00045 + 0.00018,
+      phase: Math.random() * Math.PI * 2
     }));
 
-    let angle = 0;
-    function project(x, y, z, scale) {
-      const dist = 3.2 + z;
-      if (dist <= 0.1) return null;
-      return [w * 0.72 + (x / dist) * scale, h * 0.50 + (y / dist) * scale];
-    }
-
-    function rotY(p, a) {
-      const c = Math.cos(a), s = Math.sin(a);
-      return [p[0] * c - p[2] * s, p[1], p[0] * s + p[2] * c];
-    }
-
-    function rotX(p, a) {
-      const c = Math.cos(a), s = Math.sin(a);
-      return [p[0], p[1] * c - p[2] * s, p[1] * s + p[2] * c];
-    }
-
+    let t = 0;
     function tick() {
       if (!document.getElementById('hero3dCanvas')) return;
       ctx.clearRect(0, 0, w, h);
-      angle += 0.0055;
+      t += 0.025;
 
-      particles.forEach(pt => {
-        pt.y -= pt.s;
-        if (pt.y < -1.6) pt.y = 1.6;
-        const px = w * 0.5 + ((pt.x + mouseX * 0.4) / pt.z) * (w * 0.45);
-        const py = h * 0.5 + ((pt.y + mouseY * 0.4) / pt.z) * (h * 0.45);
-        ctx.fillStyle = `rgba(234, 219, 195, ${Math.max(0.08, 0.48 - pt.z * 0.1)})`;
+      for (const sp of sparks) {
+        sp.y -= sp.speed;
+        if (sp.y < -0.02) sp.y = 1.02;
+        const twinkle = 0.25 + 0.55 * (0.5 + 0.5 * Math.sin(t + sp.phase));
+        ctx.fillStyle = `rgba(234, 219, 195, ${twinkle.toFixed(2)})`;
         ctx.beginPath();
-        ctx.arc(px, py, pt.r, 0, Math.PI * 2);
+        ctx.arc(sp.x * w, sp.y * h, sp.r, 0, Math.PI * 2);
         ctx.fill();
-      });
-
-      const scale = Math.min(w, h) * 0.52;
-      const pts2d = oct.map(v => {
-        let p = rotY(v, angle + mouseX * 0.6);
-        p = rotX(p, 0.35 + mouseY * 0.4);
-        return project(p[0], p[1], p[2] + 0.5, scale);
-      });
-
-      ctx.strokeStyle = 'rgba(214, 195, 165, 0.18)';
-      ctx.lineWidth = 1;
-      ctx.beginPath();
-      edges.forEach(([a, b]) => {
-        if (!pts2d[a] || !pts2d[b]) return;
-        ctx.moveTo(pts2d[a][0], pts2d[a][1]);
-        ctx.lineTo(pts2d[b][0], pts2d[b][1]);
-      });
-      ctx.stroke();
+      }
 
       state.heroAnimFrame = requestAnimationFrame(tick);
     }
@@ -346,21 +363,21 @@
     const tabProducts = products.filter(p => Array.isArray(p.collections) && p.collections.includes(state.activeTab));
 
     main.innerHTML = `
-      <!-- Luxury 3D Interactive Hero Showroom -->
-      <section class="hero-3d-section">
+      <!-- Luxury New Year 2027 Hero Showcase -->
+      <section class="hero-3d-section ny-hero-section">
         <canvas id="hero3dCanvas"></canvas>
-        <div class="hero-3d-grid-floor"></div>
+        <div class="ny-festive-glow"></div>
 
         <div class="hero-3d-container">
           <div>
-            <div class="hero-eyebrow-pill">
+            <div class="hero-eyebrow-pill ny-eyebrow-pill">
               <span class="hero-pulse-dot"></span>
-              <span>${esc(s.storeName || 'WIN STORE')} · 3D ATELIER</span>
+              <span>&#10024; ${esc(s.storeName || 'WIN STORE')} &middot; HAPPY NEW YEAR 2027</span>
             </div>
-            <div class="hero-3d-subtitle">${esc(s.heroSubtitle || 'WIN STORE ATELIER · WINTER 27')}</div>
+            <div class="hero-3d-subtitle">${esc(s.heroSubtitle || 'WIN STORE ATELIER · NEW YEAR 2027')}</div>
             <h1 class="hero-3d-title">${esc(s.heroTitle || 'MADE TO BE YOURS')}</h1>
             <p class="hero-3d-desc">
-              Sculpted heavyweight 480GSM Egyptian cotton silhouettes crafted in Cairo. Explore interactive 3D garments, refined boxy fits, and limited seasonal drops.
+              Sculpted heavyweight 480GSM Egyptian cotton silhouettes crafted in Cairo. Celebrate the New Year drop with EGP 50 off every piece across our entire flagship collection.
             </p>
             <div class="hero-3d-actions">
               <a href="${esc(s.heroCtaLink || '/collections/winter-27')}" data-route="${esc(s.heroCtaLink || '/collections/winter-27')}" class="hero-btn-gold">${esc(s.heroCtaText || 'SHOP NOW')}</a>
@@ -369,28 +386,28 @@
             <div class="hero-metrics-row">
               <div class="hero-metric"><strong>480 GSM</strong><span>Egyptian Fleece</span></div>
               <div class="hero-metric"><strong>20,000+</strong><span>${esc(s.heroRatingText || 'Trusted Clients')}</span></div>
-              <div class="hero-metric"><strong>3D VIEW</strong><span>Interactive Showroom</span></div>
+              <div class="hero-metric"><strong>LE 50 OFF</strong><span>New Year 2027 Drop</span></div>
             </div>
           </div>
 
           <div class="hero-stage-col">
-            <div class="stage-3d-scene" id="hero3dScene">
-              <div class="stage-3d-object" id="hero3dObject">
-                <div class="stage-3d-halo"></div>
-                <div class="float-tag-3d float-tag-top">
-                  <div class="float-tag-label">EDITION</div>
-                  <div class="float-tag-val">WIN STORE 27</div>
-                </div>
-                <div class="stage-3d-frame">
-                  <img src="${esc(featured.img)}" alt="${esc(featured.name)}" id="hero3dImg" />
-                  <div class="stage-3d-glare" id="hero3dGlare"></div>
-                </div>
-                <a href="#/products/${esc(featured.slug)}" data-route="/products/${esc(featured.slug)}" class="float-tag-3d float-tag-bottom">
-                  <div class="float-tag-label">FEATURED PIECE</div>
-                  <div class="float-tag-val" id="hero3dTitle">${esc(featured.name)}</div>
-                  <div style="font-size:12px;color:#eadbc3;margin-top:3px;" id="hero3dPrice">${fmtPrice(featured.price)} &rarr;</div>
-                </a>
+            <div class="stage-flat-scene">
+              <div class="ny-corner ny-corner-tl"></div>
+              <div class="ny-corner ny-corner-tr"></div>
+              <div class="ny-corner ny-corner-bl"></div>
+              <div class="ny-corner ny-corner-br"></div>
+              <div class="float-tag-3d float-tag-top">
+                <div class="float-tag-label">NEW YEAR 2027</div>
+                <div class="float-tag-val">WIN STORE EDITION</div>
               </div>
+              <div class="stage-3d-frame">
+                <img src="${esc(featured.img)}" alt="${esc(featured.name)}" id="hero3dImg" />
+              </div>
+              <a href="#/products/${esc(featured.slug)}" data-route="/products/${esc(featured.slug)}" class="float-tag-3d float-tag-bottom">
+                <div class="float-tag-label">FEATURED PIECE</div>
+                <div class="float-tag-val" id="hero3dTitle">${esc(featured.name)}</div>
+                <div style="font-size:12px;color:#eadbc3;margin-top:3px;" id="hero3dPrice">${fmtPrice(featured.price)} &rarr;</div>
+              </a>
             </div>
 
             <div class="stage-controls-bar">
@@ -400,12 +417,11 @@
                 </button>
               `).join('')}
             </div>
-            <div class="drag-3d-hint">DRAG OR MOVE CURSOR TO ROTATE IN 3D</div>
           </div>
         </div>
       </section>
 
-      <!-- Dark Luxury 3D Category Gallery -->
+      <!-- Dark Luxury Category Gallery -->
       <section class="category-section" id="categoryStrip">
         <div class="section-header-luxury">
           <div>
@@ -437,8 +453,9 @@
 
       <!-- Discover By Collection -->
       <section class="discover-section">
+        <div class="ny-ribbon-banner">&#10022; HAPPY NEW YEAR 2027 · FLAT LE 50 OFF EVERY PIECE &#10022;</div>
         <h2 class="section-heading">DISCOVER BY COLLECTION</h2>
-        <div class="section-sub-center">INTERACTIVE 3D SHOWCASE · SAME ICONIC PRICES</div>
+        <div class="section-sub-center">NEW YEAR 2027 FLAGSHIP · EGP 50 OFF ALL ITEMS</div>
         <div class="collection-tabs" role="tablist">
           ${tabCols.map(c => `
             <button type="button" class="tab-btn ${c.slug === state.activeTab ? 'active' : ''}" data-tab-slug="${esc(c.slug)}">
@@ -455,9 +472,7 @@
       </section>
     `;
 
-    startHero3DCanvas();
-    bindHero3DInteraction();
-    bindCard3DTilt(main);
+    startHeroAmbientCanvas();
 
     document.getElementById('heroScrollDown')?.addEventListener('click', () => {
       document.getElementById('categoryStrip')?.scrollIntoView({ behavior: 'smooth' });
@@ -489,63 +504,6 @@
         state.activeTab = btn.getAttribute('data-tab-slug');
         renderHome(main);
       });
-    });
-  }
-
-  function bindHero3DInteraction() {
-    const scene = document.getElementById('hero3dScene');
-    const obj = document.getElementById('hero3dObject');
-    const glare = document.getElementById('hero3dGlare');
-    if (!scene || !obj) return;
-
-    let dragging = false;
-    let startX = 0, startY = 0;
-    let rotX = 4, rotY = -10;
-
-    const applyTransform = () => {
-      obj.style.transform = `rotateX(${rotX}deg) rotateY(${rotY}deg)`;
-    };
-    applyTransform();
-
-    scene.addEventListener('pointerdown', e => {
-      if (e.target.closest('a')) return;
-      dragging = true;
-      startX = e.clientX;
-      startY = e.clientY;
-    });
-
-    window.addEventListener('pointermove', e => {
-      if (dragging) {
-        rotY = Math.max(-28, Math.min(28, rotY + (e.clientX - startX) * 0.25));
-        rotX = Math.max(-18, Math.min(18, rotX - (e.clientY - startY) * 0.25));
-        startX = e.clientX;
-        startY = e.clientY;
-        applyTransform();
-      }
-    });
-
-    window.addEventListener('pointerup', () => { dragging = false; });
-
-    scene.addEventListener('mousemove', e => {
-      if (dragging) return;
-      const r = scene.getBoundingClientRect();
-      const px = (e.clientX - r.left) / r.width;
-      const py = (e.clientY - r.top) / r.height;
-      rotY = (px - 0.5) * 22;
-      rotX = (0.5 - py) * 16;
-      applyTransform();
-      if (glare) {
-        glare.style.setProperty('--gx', `${(px * 100).toFixed(1)}%`);
-        glare.style.setProperty('--gy', `${(py * 100).toFixed(1)}%`);
-      }
-    });
-
-    scene.addEventListener('mouseleave', () => {
-      if (!dragging) {
-        rotX = 4;
-        rotY = -10;
-        applyTransform();
-      }
     });
   }
 
@@ -598,7 +556,6 @@
       </section>
     `;
 
-    bindCard3DTilt(main);
     document.getElementById('openFilterBtn')?.addEventListener('click', () => openFilterDrawer(slug));
     document.getElementById('resetColFilterBtn')?.addEventListener('click', () => {
       state.filters = { sort: 'featured', inStockOnly: false, minPrice: '', maxPrice: '', color: '', size: '' };
@@ -690,11 +647,7 @@
       color: colors[0]?.name || 'Default',
       selectedImage: (colors[0]?.image ? asset(colors[0].image) : images[0]),
       size: sizes[0] || 'L',
-      qty: 1,
-      mode3d: true,
-      rotX: -4,
-      rotY: 12,
-      zoom: 1
+      qty: 1
     };
 
     const isSoldOut = Number(prod.stock) <= 0;
@@ -706,27 +659,8 @@
       <section class="pdp-page">
         <div class="pdp-layout">
           <div class="pdp-gallery">
-            <div class="pdp-mode-bar">
-              <div class="pdp-mode-tabs">
-                <button type="button" class="pdp-mode-btn active" id="pdpMode3dBtn">3D VIEW</button>
-                <button type="button" class="pdp-mode-btn" id="pdpModeFlatBtn">FLAT GALLERY</button>
-              </div>
-              <div class="pdp-angle-pills" id="pdpAngleBar">
-                <button type="button" class="pdp-angle-btn" data-angle="left">3/4 L</button>
-                <button type="button" class="pdp-angle-btn" data-angle="front">FRONT</button>
-                <button type="button" class="pdp-angle-btn" data-angle="right">3/4 R</button>
-              </div>
-            </div>
-
-            <div class="pdp-3d-stage" id="pdp3dStage">
-              <div class="pdp-3d-pedestal-shadow"></div>
-              <div class="pdp-3d-card" id="pdp3dCard">
-                <img id="pdpMainImg" src="${esc(images[0])}" alt="${esc(prod.name)}" />
-              </div>
-              <div class="pdp-3d-hud">
-                <span>WIN STORE 3D STUDIO</span>
-                <span>DRAG TO ROTATE</span>
-              </div>
+            <div class="pdp-flat-stage">
+              <img id="pdpMainImg" src="${esc(state.pdp.selectedImage || images[0])}" alt="${esc(prod.name)}" />
             </div>
 
             ${images.length > 1 ? `
@@ -822,59 +756,6 @@
       </section>
       ${!isSoldOut ? `<button type="button" class="pdp-sticky-bar" id="pdpStickyAdd">ADD TO BAG — ${fmtPrice(prod.price)}</button>` : ''}
     `;
-
-    bindCard3DTilt(main);
-
-    const stage = document.getElementById('pdp3dStage');
-    const card3d = document.getElementById('pdp3dCard');
-    const apply3d = () => {
-      if (!state.pdp.mode3d) return;
-      card3d.style.transform = `rotateX(${state.pdp.rotX}deg) rotateY(${state.pdp.rotY}deg) scale(${state.pdp.zoom})`;
-    };
-    apply3d();
-
-    let dragging = false, sx = 0, sy = 0;
-    stage.addEventListener('pointerdown', e => {
-      if (!state.pdp.mode3d) return;
-      dragging = true;
-      sx = e.clientX;
-      sy = e.clientY;
-    });
-    window.addEventListener('pointermove', e => {
-      if (!dragging || !state.pdp.mode3d) return;
-      state.pdp.rotY = Math.max(-32, Math.min(32, state.pdp.rotY + (e.clientX - sx) * 0.25));
-      state.pdp.rotX = Math.max(-16, Math.min(16, state.pdp.rotX - (e.clientY - sy) * 0.25));
-      sx = e.clientX;
-      sy = e.clientY;
-      apply3d();
-    });
-    window.addEventListener('pointerup', () => { dragging = false; });
-
-    document.getElementById('pdpMode3dBtn').onclick = () => {
-      state.pdp.mode3d = true;
-      stage.classList.remove('flat-mode');
-      document.getElementById('pdpMode3dBtn').classList.add('active');
-      document.getElementById('pdpModeFlatBtn').classList.remove('active');
-      document.getElementById('pdpAngleBar').style.display = 'flex';
-      apply3d();
-    };
-    document.getElementById('pdpModeFlatBtn').onclick = () => {
-      state.pdp.mode3d = false;
-      stage.classList.add('flat-mode');
-      document.getElementById('pdpModeFlatBtn').classList.add('active');
-      document.getElementById('pdpMode3dBtn').classList.remove('active');
-      document.getElementById('pdpAngleBar').style.display = 'none';
-    };
-
-    main.querySelectorAll('[data-angle]').forEach(btn => {
-      btn.onclick = () => {
-        const a = btn.getAttribute('data-angle');
-        if (a === 'left') { state.pdp.rotY = -22; state.pdp.rotX = -3; }
-        else if (a === 'right') { state.pdp.rotY = 22; state.pdp.rotX = -3; }
-        else { state.pdp.rotY = 0; state.pdp.rotX = 0; }
-        apply3d();
-      };
-    });
 
     const setImg = idx => {
       state.pdp.imgIdx = (idx + images.length) % images.length;
@@ -1314,6 +1195,7 @@
       e.preventDefault();
       const paymentMethod = paySelect.value;
       const instaRef = document.getElementById('coInstaRef')?.value.trim() || '';
+      const cartSnapshot = state.cart.map(i => ({ productId: i.productId, name: i.name, color: i.color, size: i.size, price: i.price, qty: i.qty }));
       const payload = {
         customerName: document.getElementById('coName').value.trim(),
         phone: document.getElementById('coPhone').value.trim(),
@@ -1322,11 +1204,14 @@
         paymentMethod,
         instaPayRef: paymentMethod === 'InstaPay' ? instaRef : '',
         notes: document.getElementById('coNotes').value.trim(),
-        items: state.cart.map(i => ({ productId: i.productId, name: i.name, color: i.color, size: i.size, price: i.price, qty: i.qty })),
+        items: cartSnapshot,
         subtotal,
         shipping,
         total
       };
+
+      const orderWaPhone = s.whatsappPhone || s.contactPhone || '01132886723';
+      const waTarget = toWaNumber(orderWaPhone);
 
       try {
         const data = await window.WinstoreAPI.createOrder(payload);
@@ -1334,8 +1219,36 @@
         saveCart();
         await fetchStore();
 
+        const itemsLines = payload.items.map((item, idx) =>
+          `${idx + 1}. ${item.name} — اللون: ${item.color} | المقاس: ${item.size} | الكمية: ${item.qty} — ${fmtPrice(Number(item.price) * Number(item.qty))}`
+        ).join('\n');
+
+        const instaLine = paymentMethod === 'InstaPay'
+          ? `\n💳 تحويل InstaPay إلى: ${s.instaPayPhone || '01011977304'}${instaRef ? ` (المرجع: ${instaRef})` : ''}`
+          : '';
+
+        const waMessage = [
+          `🛍️ *طلب جديد من متجر ${s.storeName || 'WIN STORE'}*`,
+          `رقم الطلب: #${data.order.id}`,
+          `👤 الاسم: ${payload.customerName}`,
+          `📱 الموبايل: ${payload.phone}`,
+          `📍 المحافظة: ${payload.governorate}`,
+          `🏠 العنوان: ${payload.address}`,
+          `💳 طريقة الدفع: ${paymentMethod}${instaLine}`,
+          ``,
+          `📦 *المنتجات:*`,
+          itemsLines,
+          ``,
+          `🚚 الشحن: ${shipping === 0 ? 'مجاني' : fmtPrice(shipping)}`,
+          `💰 *الإجمالي:* ${fmtPrice(total)}`,
+          payload.notes ? `📝 ملاحظات: ${payload.notes}` : ''
+        ].filter(Boolean).join('\n');
+
+        const waUrl = `https://wa.me/${waTarget}?text=${encodeURIComponent(waMessage)}`;
+        try { window.open(waUrl, '_blank', 'noopener'); } catch {}
+
         const instaConfirmHtml = paymentMethod === 'InstaPay'
-          ? `<div style="background:#faf9f5;border:1px solid #ddd;padding:12px;margin-bottom:18px;font-size:13px;">
+          ? `<div style="background:#faf9f5;border:1px solid #ddd;padding:12px;margin-bottom:14px;font-size:13px;">
                <div><strong>الدفع عبر InstaPay:</strong> ${esc(s.instaPayPhone || '01011977304')}</div>
                <div>المبلغ: <strong>${fmtPrice(total)}</strong></div>
              </div>`
@@ -1347,8 +1260,15 @@
             <h2 style="font-size:20px;font-weight:800;margin-bottom:8px;">ORDER CONFIRMED</h2>
             <p style="font-size:14px;margin-bottom:14px;">Order ID: <strong>${esc(data.order.id)}</strong></p>
             ${instaConfirmHtml}
-            <p style="font-size:13px;color:#444;margin-bottom:22px;">Thank you, ${esc(payload.customerName)}! We will contact you on <strong>${esc(payload.phone)}</strong>.</p>
-            <button type="button" class="btn-black" onclick="window.__closeModal()">CONTINUE SHOPPING</button>
+            <p style="font-size:13px;color:#444;margin-bottom:16px;" dir="rtl">
+              شكراً ليك يا <strong>${esc(payload.customerName)}</strong>! اضغط الزر بالأسفل لإرسال تفاصيل طلبك مباشرة على واتساب (<strong>${esc(orderWaPhone)}</strong>) لتأكيد الشحن فوراً:
+            </p>
+            <div style="display:flex;flex-direction:column;gap:10px;align-items:center;">
+              <a href="${esc(waUrl)}" target="_blank" rel="noopener noreferrer" class="btn-wa-confirm">
+                إرسال الطلب على واتساب (${esc(orderWaPhone)})
+              </a>
+              <button type="button" class="btn-outline" onclick="window.__closeModal()">CONTINUE SHOPPING</button>
+            </div>
           </div>
         `);
       } catch (err) {
@@ -1465,6 +1385,7 @@
   }
 
   async function init() {
+    startNewYearSnow();
     bindGlobalEvents();
     renderCartBadge();
     await fetchStore();
