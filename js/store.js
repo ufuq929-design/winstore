@@ -80,13 +80,13 @@
     document.title = `${nameEn} — Luxury Streetwear Flagship`;
 
     const track = document.getElementById('announcementTrack');
-    const ann = esc(s.announcementText || 'HAPPY NEW YEAR 2027 · EGP 50 OFF ALL PIECES');
+    const ann = esc(s.announcementText || 'WIN STORE · BLANK SEASON 27 · CAIRO & GIZA SHIPPING LE 95 · OTHER GOVERNORATES LE 112');
     track.innerHTML = `<span>${ann}</span><span>${ann}</span><span>${ann}</span>`;
 
     document.getElementById('headerLogoImg').src = logoUrl;
     document.getElementById('drawerLogoImg').src = logoUrl;
     document.getElementById('footerLogoImg').src = logoUrl;
-    document.getElementById('footerCopyright').textContent = `© 2027 ${nameEn}`;
+    document.getElementById('footerCopyright').textContent = `© 2026 ${nameEn}`;
     const addrEl = document.getElementById('footerAddressText');
     if (addrEl) addrEl.textContent = s.contactAddress || '';
     const contactEl = document.getElementById('footerContactText');
@@ -242,130 +242,6 @@
     `;
   }
 
-  function startNewYearSnow() {
-    const canvas = document.getElementById('nySnowCanvas');
-    if (!canvas || canvas._running) return;
-    canvas._running = true;
-    const ctx = canvas.getContext('2d');
-    let w = 0, h = 0;
-
-    function resize() {
-      w = canvas.width = window.innerWidth;
-      h = canvas.height = window.innerHeight;
-    }
-    resize();
-    window.addEventListener('resize', resize, { passive: true });
-
-    const flakes = Array.from({ length: 42 }, (_, idx) => ({
-      x: Math.random() * w,
-      y: Math.random() * h,
-      r: Math.random() * 2.1 + 0.8,
-      vy: Math.random() * 0.65 + 0.25,
-      vx: (Math.random() - 0.5) * 0.35,
-      gold: idx % 4 === 0,
-      alpha: Math.random() * 0.45 + 0.18
-    }));
-
-    function draw() {
-      ctx.clearRect(0, 0, w, h);
-      for (const f of flakes) {
-        f.y += f.vy;
-        f.x += f.vx + Math.sin(f.y * 0.015) * 0.22;
-        if (f.y > h + 8) { f.y = -8; f.x = Math.random() * w; }
-        if (f.x > w + 8) f.x = -8;
-        if (f.x < -8) f.x = w + 8;
-        ctx.fillStyle = f.gold
-          ? `rgba(234, 219, 195, ${f.alpha})`
-          : `rgba(255, 255, 255, ${f.alpha * 0.8})`;
-        ctx.beginPath();
-        ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
-        ctx.fill();
-      }
-      requestAnimationFrame(draw);
-    }
-    requestAnimationFrame(draw);
-  }
-
-  function startHeroAmbientCanvas() {
-    const canvas = document.getElementById('hero3dCanvas');
-    if (!canvas) return;
-    const ctx = canvas.getContext('2d');
-    let w = 0, h = 0;
-
-    function resize() {
-      w = canvas.width = canvas.offsetWidth || window.innerWidth;
-      h = canvas.height = canvas.offsetHeight || window.innerHeight;
-    }
-    resize();
-    window.addEventListener('resize', resize, { passive: true });
-
-    const sparks = Array.from({ length: 55 }, () => ({
-      x: Math.random(),
-      y: Math.random(),
-      r: Math.random() * 2.2 + 0.7,
-      speed: Math.random() * 0.00045 + 0.00018,
-      phase: Math.random() * Math.PI * 2
-    }));
-
-    let t = 0;
-    function tick() {
-      if (!document.getElementById('hero3dCanvas')) return;
-      ctx.clearRect(0, 0, w, h);
-      t += 0.025;
-
-      for (const sp of sparks) {
-        sp.y -= sp.speed;
-        if (sp.y < -0.02) sp.y = 1.02;
-        const twinkle = 0.25 + 0.55 * (0.5 + 0.5 * Math.sin(t + sp.phase));
-        ctx.fillStyle = `rgba(234, 219, 195, ${twinkle.toFixed(2)})`;
-        ctx.beginPath();
-        ctx.arc(sp.x * w, sp.y * h, sp.r, 0, Math.PI * 2);
-        ctx.fill();
-      }
-
-      state.heroAnimFrame = requestAnimationFrame(tick);
-    }
-
-    state.heroAnimFrame = requestAnimationFrame(tick);
-  }
-
-  function xmasTreeSvg(cls) {
-    return `
-      <svg class="${cls}" viewBox="0 0 140 190" aria-hidden="true">
-        <defs>
-          <radialGradient id="starGlow" cx="50%" cy="50%" r="50%">
-            <stop offset="0%" stop-color="#fef08a" stop-opacity="0.95"/>
-            <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
-          </radialGradient>
-        </defs>
-        <circle cx="70" cy="18" r="18" fill="url(#starGlow)"/>
-        <rect x="61" y="152" width="18" height="28" rx="2" fill="#5c3820"/>
-        <polygon points="70,18 32,72 108,72" fill="#0f5132"/>
-        <path d="M70,18 L54,42 Q70,48 86,42 Z" fill="rgba(255,255,255,0.22)"/>
-        <polygon points="70,46 22,110 118,110" fill="#146c43"/>
-        <path d="M70,46 L50,74 Q70,82 90,74 Z" fill="rgba(255,255,255,0.18)"/>
-        <polygon points="70,78 10,154 130,154" fill="#198754"/>
-        <path d="M36,68 Q70,80 104,68" fill="none" stroke="#eadbc3" stroke-width="2" stroke-dasharray="3 3"/>
-        <path d="M26,104 Q70,120 114,104" fill="none" stroke="#eadbc3" stroke-width="2.2" stroke-dasharray="3 3"/>
-        <path d="M16,144 Q70,162 124,144" fill="none" stroke="#eadbc3" stroke-width="2.4" stroke-dasharray="3 3"/>
-        <polygon points="70,4 74,14 84,14 76,20 79,30 70,24 61,30 64,20 56,14 66,14" fill="#fde047"/>
-        <circle cx="58" cy="54" r="4" fill="#dc2626" class="xmas-ornament"/>
-        <circle cx="82" cy="60" r="4" fill="#fde047" class="xmas-ornament"/>
-        <circle cx="48" cy="94" r="4.5" fill="#fde047" class="xmas-ornament"/>
-        <circle cx="72" cy="86" r="4.5" fill="#ffffff" class="xmas-ornament"/>
-        <circle cx="92" cy="98" r="4.5" fill="#dc2626" class="xmas-ornament"/>
-        <circle cx="36" cy="134" r="5" fill="#dc2626" class="xmas-ornament"/>
-        <circle cx="62" cy="126" r="5" fill="#fde047" class="xmas-ornament"/>
-        <circle cx="88" cy="136" r="5" fill="#ffffff" class="xmas-ornament"/>
-        <circle cx="106" cy="142" r="4.5" fill="#dc2626" class="xmas-ornament"/>
-        <rect x="20" y="162" width="22" height="18" rx="2" fill="#b91c1c"/>
-        <rect x="29" y="162" width="4" height="18" fill="#fde047"/>
-        <rect x="96" y="160" width="24" height="20" rx="2" fill="#b45309"/>
-        <rect x="106" y="160" width="4" height="20" fill="#ffffff"/>
-      </svg>
-    `;
-  }
-
   function renderHome(main) {
     const s = state.store.settings || {};
     const collections = state.store.collections || [];
@@ -400,22 +276,18 @@
     const tabProducts = products.filter(p => Array.isArray(p.collections) && p.collections.includes(state.activeTab));
 
     main.innerHTML = `
-      <!-- Luxury Christmas & New Year 2027 Hero Showcase -->
-      <section class="hero-3d-section ny-hero-section xmas-hero-section">
-        <canvas id="hero3dCanvas"></canvas>
-        <div class="ny-festive-glow"></div>
-        <div class="xmas-treeline" aria-hidden="true"></div>
-
+      <!-- Luxury Flagship Hero Showcase -->
+      <section class="hero-3d-section">
         <div class="hero-3d-container">
           <div>
-            <div class="hero-eyebrow-pill ny-eyebrow-pill xmas-eyebrow-pill">
+            <div class="hero-eyebrow-pill">
               <span class="hero-pulse-dot"></span>
-              <span>&#127876; ${esc(s.storeName || 'WIN STORE')} &middot; CHRISTMAS &amp; NEW YEAR 2027</span>
+              <span>${esc(s.storeName || 'WIN STORE')} &middot; WINTER 27 FLAGSHIP</span>
             </div>
-            <div class="hero-3d-subtitle">${esc(s.heroSubtitle || 'WIN STORE ATELIER · HOLIDAY EDITION')}</div>
+            <div class="hero-3d-subtitle">${esc(s.heroSubtitle || 'WIN STORE ATELIER · WINTER 27')}</div>
             <h1 class="hero-3d-title">${esc(s.heroTitle || 'MADE TO BE YOURS')}</h1>
             <p class="hero-3d-desc">
-              Sculpted heavyweight 480GSM Egyptian cotton silhouettes crafted in Cairo. Celebrate Christmas &amp; New Year with EGP 50 off every piece across our festive collection.
+              Sculpted heavyweight 480GSM Egyptian cotton silhouettes crafted in Cairo. Refined boxy fits, luxury heavyweight fleece, and timeless everyday essentials.
             </p>
             <div class="hero-3d-actions">
               <a href="${esc(s.heroCtaLink || '/collections/winter-27')}" data-route="${esc(s.heroCtaLink || '/collections/winter-27')}" class="hero-btn-gold">${esc(s.heroCtaText || 'SHOP NOW')}</a>
@@ -424,32 +296,24 @@
             <div class="hero-metrics-row">
               <div class="hero-metric"><strong>480 GSM</strong><span>Egyptian Fleece</span></div>
               <div class="hero-metric"><strong>20,000+</strong><span>${esc(s.heroRatingText || 'Trusted Clients')}</span></div>
-              <div class="hero-metric"><strong>LE 50 OFF</strong><span>Holiday Event</span></div>
+              <div class="hero-metric"><strong>100%</strong><span>Egyptian Cotton</span></div>
             </div>
           </div>
 
           <div class="hero-stage-col">
-            <div class="hero-xmas-stage-wrap">
-              ${xmasTreeSvg('hero-xmas-tree hero-xmas-tree-left')}
-              <div class="stage-flat-scene">
-                <div class="ny-corner ny-corner-tl"></div>
-                <div class="ny-corner ny-corner-tr"></div>
-                <div class="ny-corner ny-corner-bl"></div>
-                <div class="ny-corner ny-corner-br"></div>
-                <div class="float-tag-3d float-tag-top xmas-tag-top">
-                  <div class="float-tag-label">&#127876; MERRY CHRISTMAS</div>
-                  <div class="float-tag-val">HOLIDAY EDITION 27</div>
-                </div>
-                <div class="stage-3d-frame">
-                  <img src="${esc(featured.img)}" alt="${esc(featured.name)}" id="hero3dImg" />
-                </div>
-                <a href="#/products/${esc(featured.slug)}" data-route="/products/${esc(featured.slug)}" class="float-tag-3d float-tag-bottom">
-                  <div class="float-tag-label">FEATURED PIECE</div>
-                  <div class="float-tag-val" id="hero3dTitle">${esc(featured.name)}</div>
-                  <div style="font-size:12px;color:#eadbc3;margin-top:3px;" id="hero3dPrice">${fmtPrice(featured.price)} &rarr;</div>
-                </a>
+            <div class="stage-flat-scene">
+              <div class="float-tag-3d float-tag-top">
+                <div class="float-tag-label">EDITION</div>
+                <div class="float-tag-val">WIN STORE 27</div>
               </div>
-              ${xmasTreeSvg('hero-xmas-tree hero-xmas-tree-right')}
+              <div class="stage-3d-frame">
+                <img src="${esc(featured.img)}" alt="${esc(featured.name)}" id="hero3dImg" />
+              </div>
+              <a href="#/products/${esc(featured.slug)}" data-route="/products/${esc(featured.slug)}" class="float-tag-3d float-tag-bottom">
+                <div class="float-tag-label">FEATURED PIECE</div>
+                <div class="float-tag-val" id="hero3dTitle">${esc(featured.name)}</div>
+                <div style="font-size:12px;color:#eadbc3;margin-top:3px;" id="hero3dPrice">${fmtPrice(featured.price)} &rarr;</div>
+              </a>
             </div>
 
             <div class="stage-controls-bar">
@@ -467,7 +331,7 @@
       <section class="category-section" id="categoryStrip">
         <div class="section-header-luxury">
           <div>
-            <div class="section-kicker">&#127876; HOLIDAY CAPSULE · CURATED SILHOUETTES</div>
+            <div class="section-kicker">CURATED SILHOUETTES</div>
             <h2 class="section-title-white">SHOP BY CATEGORY</h2>
           </div>
           <a href="#/collections/all" data-route="/collections/all" class="hero-btn-glass" style="padding:10px 20px;">VIEW ALL PIECES</a>
@@ -478,7 +342,7 @@
           <div class="category-track">
             ${visibleCarousel.map(col => `
               <a href="#/collections/${esc(col.slug)}" data-route="/collections/${esc(col.slug)}" class="category-tile">
-                <img src="${esc(asset(col.image || 'images/cat-hoodies.png'))}" alt="${esc(col.name)}" />
+                <img src="${esc(asset(col.image || 'images/cat-hoodies.jpg'))}" alt="${esc(col.name)}" />
                 <div class="category-tile-meta">
                   <div>
                     <div class="category-tile-sub">WIN STORE CAPSULE</div>
@@ -495,11 +359,8 @@
 
       <!-- Discover By Collection -->
       <section class="discover-section">
-        <div class="ny-ribbon-banner xmas-ribbon-banner">
-          &#127876; MERRY CHRISTMAS &amp; HAPPY NEW YEAR 2027 · FLAT LE 50 OFF EVERY PIECE &#127873;
-        </div>
         <h2 class="section-heading">DISCOVER BY COLLECTION</h2>
-        <div class="section-sub-center">NEW YEAR 2027 FLAGSHIP · EGP 50 OFF ALL ITEMS</div>
+        <div class="section-sub-center">WINTER 27 CAPSULE · 480GSM HEAVYWEIGHT ESSENTIALS</div>
         <div class="collection-tabs" role="tablist">
           ${tabCols.map(c => `
             <button type="button" class="tab-btn ${c.slug === state.activeTab ? 'active' : ''}" data-tab-slug="${esc(c.slug)}">
@@ -515,8 +376,6 @@
         </div>
       </section>
     `;
-
-    startHeroAmbientCanvas();
 
     document.getElementById('heroScrollDown')?.addEventListener('click', () => {
       document.getElementById('categoryStrip')?.scrollIntoView({ behavior: 'smooth' });
@@ -1149,13 +1008,22 @@
     `);
   }
 
+  function getGovShipping(gov, settings) {
+    const s = settings || {};
+    const cairoGizaFee = Number(s.shippingFeeCairoGiza ?? 95);
+    const otherFee = Number(s.shippingFeeOther ?? 112);
+    const g = String(gov || '');
+    const isCairoOrGiza = g.startsWith('Cairo') || g.startsWith('Giza') || g.includes('القاهرة') || g.includes('الجيزة');
+    return isCairoOrGiza ? cairoGizaFee : otherFee;
+  }
+
   function openCheckoutModal() {
     if (state.cart.length === 0) return;
     const s = state.store?.settings || {};
     const subtotal = state.cart.reduce((sum, i) => sum + Number(i.price) * Number(i.qty), 0);
-    const freeAbove = Number(s.freeShippingAbove || 2000);
-    const shipping = subtotal >= freeAbove ? 0 : Number(s.shippingFee ?? 90);
-    const total = subtotal + shipping;
+    let currentGov = 'Cairo (القاهرة)';
+    let shipping = getGovShipping(currentGov, s);
+    let total = subtotal + shipping;
 
     openModal(`
       <div class="modal-header">
@@ -1170,12 +1038,12 @@
           </div>
         `).join('')}
         <div style="border-top:1px solid #ddd;margin-top:8px;padding-top:8px;display:flex;justify-content:space-between;">
-          <span>Shipping (All Governorates / لكل المحافظات)</span>
-          <span>${shipping === 0 ? 'FREE' : fmtPrice(shipping)}</span>
+          <span id="coShippingLabel">Shipping (Cairo &amp; Giza / القاهرة والجيزة)</span>
+          <strong id="coShippingVal">${fmtPrice(shipping)}</strong>
         </div>
         <div style="display:flex;justify-content:space-between;font-size:15px;font-weight:800;margin-top:6px;">
           <span>Total</span>
-          <span>${fmtPrice(total)}</span>
+          <span id="coTotalVal">${fmtPrice(total)}</span>
         </div>
       </div>
 
@@ -1183,34 +1051,34 @@
         <div class="form-field"><label>Full Name / الاسم بالكامل</label><input type="text" id="coName" required placeholder="Omar Ahmed" /></div>
         <div class="form-field"><label>Phone Number / رقم الموبايل</label><input type="tel" id="coPhone" required placeholder="010xxxxxxxx" /></div>
         <div class="form-field">
-          <label>Governorate / المحافظة</label>
+          <label>Governorate / المحافظة (القاهرة والجيزة LE 95 · باقي المحافظات LE 112)</label>
           <select id="coGov">
-            <option value="Cairo (القاهرة)">Cairo (القاهرة)</option>
-            <option value="Giza (الجيزة)">Giza (الجيزة)</option>
-            <option value="Alexandria (الإسكندرية)">Alexandria (الإسكندرية)</option>
-            <option value="Qalyubia (القليوبية)">Qalyubia (القليوبية)</option>
-            <option value="Dakahlia (الدقهلية)">Dakahlia (الدقهلية)</option>
-            <option value="Sharqia (الشرقية)">Sharqia (الشرقية)</option>
-            <option value="Gharbia (الغربية)">Gharbia (الغربية)</option>
-            <option value="Monufia (المنوفية)">Monufia (المنوفية)</option>
-            <option value="Beheira (البحيرة)">Beheira (البحيرة)</option>
-            <option value="Kafr El Sheikh (كفر الشيخ)">Kafr El Sheikh (كفر الشيخ)</option>
-            <option value="Damietta (دمياط)">Damietta (دمياط)</option>
-            <option value="Port Said (بورسعيد)">Port Said (بورسعيد)</option>
-            <option value="Ismailia (الإسماعيلية)">Ismailia (الإسماعيلية)</option>
-            <option value="Suez (السويس)">Suez (السويس)</option>
-            <option value="Fayoum (الفيوم)">Fayoum (الفيوم)</option>
-            <option value="Beni Suef (بني سويف)">Beni Suef (بني سويف)</option>
-            <option value="Minya (المنيا)">Minya (المنيا)</option>
-            <option value="Assiut (أسيوط)">Assiut (أسيوط)</option>
-            <option value="Sohag (سوهاج)">Sohag (سوهاج)</option>
-            <option value="Qena (قنا)">Qena (قنا)</option>
-            <option value="Luxor (الأقصر)">Luxor (الأقصر)</option>
-            <option value="Aswan (أسوان)">Aswan (أسوان)</option>
-            <option value="Red Sea (البحر الأحمر)">Red Sea (البحر الأحمر)</option>
-            <option value="Matrouh (مطروح)">Matrouh (مطروح)</option>
-            <option value="New Valley (الوادي الجديد)">New Valley (الوادي الجديد)</option>
-            <option value="Sinai (سيناء)">North / South Sinai (سيناء)</option>
+            <option value="Cairo (القاهرة)">Cairo (القاهرة) — LE 95</option>
+            <option value="Giza (الجيزة)">Giza (الجيزة) — LE 95</option>
+            <option value="Alexandria (الإسكندرية)">Alexandria (الإسكندرية) — LE 112</option>
+            <option value="Qalyubia (القليوبية)">Qalyubia (القليوبية) — LE 112</option>
+            <option value="Dakahlia (الدقهلية)">Dakahlia (الدقهلية) — LE 112</option>
+            <option value="Sharqia (الشرقية)">Sharqia (الشرقية) — LE 112</option>
+            <option value="Gharbia (الغربية)">Gharbia (الغربية) — LE 112</option>
+            <option value="Monufia (المنوفية)">Monufia (المنوفية) — LE 112</option>
+            <option value="Beheira (البحيرة)">Beheira (البحيرة) — LE 112</option>
+            <option value="Kafr El Sheikh (كفر الشيخ)">Kafr El Sheikh (كفر الشيخ) — LE 112</option>
+            <option value="Damietta (دمياط)">Damietta (دمياط) — LE 112</option>
+            <option value="Port Said (بورسعيد)">Port Said (بورسعيد) — LE 112</option>
+            <option value="Ismailia (الإسماعيلية)">Ismailia (الإسماعيلية) — LE 112</option>
+            <option value="Suez (السويس)">Suez (السويس) — LE 112</option>
+            <option value="Fayoum (الفيوم)">Fayoum (الفيوم) — LE 112</option>
+            <option value="Beni Suef (بني سويف)">Beni Suef (بني سويف) — LE 112</option>
+            <option value="Minya (المنيا)">Minya (المنيا) — LE 112</option>
+            <option value="Assiut (أسيوط)">Assiut (أسيوط) — LE 112</option>
+            <option value="Sohag (سوهاج)">Sohag (سوهاج) — LE 112</option>
+            <option value="Qena (قنا)">Qena (قنا) — LE 112</option>
+            <option value="Luxor (الأقصر)">Luxor (الأقصر) — LE 112</option>
+            <option value="Aswan (أسوان)">Aswan (أسوان) — LE 112</option>
+            <option value="Red Sea (البحر الأحمر)">Red Sea (البحر الأحمر) — LE 112</option>
+            <option value="Matrouh (مطروح)">Matrouh (مطروح) — LE 112</option>
+            <option value="New Valley (الوادي الجديد)">New Valley (الوادي الجديد) — LE 112</option>
+            <option value="Sinai (سيناء)">North / South Sinai (سيناء) — LE 112</option>
           </select>
         </div>
         <div class="form-field"><label>Detailed Address / العنوان بالتفصيل</label><input type="text" id="coAddress" required placeholder="Street, Building, Floor" /></div>
@@ -1225,7 +1093,7 @@
         <div id="instaPayBox" style="display:none;border:1px solid #09090b;background:#faf9f5;padding:14px;margin-bottom:14px;">
           <div style="font-size:11px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:6px;">INSTAPAY TRANSFER DETAILS / بيانات التحويل عبر انستا باي</div>
           <p style="font-size:13px;margin-bottom:10px;line-height:1.6;">
-            حوّل إجمالي الطلب (<strong>${fmtPrice(total)}</strong>) على رقم انستا باي التالي:
+            حوّل إجمالي الطلب (<strong id="instaPayTotalText">${fmtPrice(total)}</strong>) على رقم انستا باي التالي:
           </p>
           <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;background:#09090b;color:#eadbc3;padding:10px 14px;margin-bottom:10px;">
             <strong style="font-size:16px;letter-spacing:0.08em;" id="instaPayPhoneDisplay">${esc(s.instaPayPhone || '01011977304')}</strong>
@@ -1238,9 +1106,26 @@
         </div>
 
         <div class="form-field"><label>Notes (Optional)</label><input type="text" id="coNotes" /></div>
-        <button type="submit" class="btn-black" style="width:100%;padding:15px;">PLACE ORDER — ${fmtPrice(total)}</button>
+        <button type="submit" class="btn-black" id="coSubmitBtn" style="width:100%;padding:15px;">PLACE ORDER — ${fmtPrice(total)}</button>
       </form>
     `);
+
+    const govSelect = document.getElementById('coGov');
+    const updateShippingUi = () => {
+      currentGov = govSelect.value;
+      shipping = getGovShipping(currentGov, s);
+      total = subtotal + shipping;
+      const isCg = currentGov.startsWith('Cairo') || currentGov.startsWith('Giza');
+      document.getElementById('coShippingLabel').textContent = isCg
+        ? 'Shipping (Cairo & Giza / القاهرة والجيزة)'
+        : 'Shipping (Other Governorates / باقي المحافظات)';
+      document.getElementById('coShippingVal').textContent = fmtPrice(shipping);
+      document.getElementById('coTotalVal').textContent = fmtPrice(total);
+      document.getElementById('coSubmitBtn').textContent = `PLACE ORDER — ${fmtPrice(total)}`;
+      const instaTot = document.getElementById('instaPayTotalText');
+      if (instaTot) instaTot.textContent = fmtPrice(total);
+    };
+    govSelect.addEventListener('change', updateShippingUi);
 
     const paySelect = document.getElementById('coPay');
     const instaBox = document.getElementById('instaPayBox');
@@ -1450,7 +1335,6 @@
   }
 
   async function init() {
-    startNewYearSnow();
     bindGlobalEvents();
     renderCartBadge();
     await fetchStore();
