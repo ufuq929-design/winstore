@@ -4,8 +4,8 @@
                      "storeNameAr":  "وين ستور",
                      "currency":  "LE",
                      "currencyCode":  "EGP",
-                     "announcementText":  "MERRY CHRISTMAS \u0026 HAPPY NEW YEAR 2027 · LE 50 OFF ALL PIECES · LE 90 SHIPPING",
-                     "heroSubtitle":  "WIN STORE ATELIER · CHRISTMAS \u0026 NEW YEAR 27",
+                     "announcementText":  "WIN STORE · BLANK SEASON 27 · CAIRO \u0026 GIZA SHIPPING LE 95 · OTHER GOVERNORATES LE 112",
+                     "heroSubtitle":  "WIN STORE ATELIER · WINTER 27",
                      "heroTitle":  "MADE TO BE YOURS",
                      "heroCtaText":  "SHOP NOW",
                      "heroCtaLink":  "#/collections/winter-27",
@@ -19,15 +19,17 @@
                      "shippingTimeShort":  "SHIPPING TAKES FROM 2 TO 6 WORKING DAYS",
                      "shippingPolicy":  "يتم الشحن خلال 3 إلى 5 أيام عمل، ويتم التواصل معكم هاتفياً لتأكيد الطلب قبل الشحن.\nShipping takes place within 3 to 5 business days, and you will be contacted by phone to confirm the order before shipping.",
                      "returnsPolicy":  "معاك 14 يوم من يوم استلام الطلب لو حابب ترجّع القطعة. خلال الفترة دي تقدر تشوفها براحتك وتتأكد إنها مناسبة ليك، وبعد انتهاء الـ 14 يوم للأسف مش هنقدر نقبل أي طلب استرجاع.\nلازم القطعة تكون بنفس حالتها الأصلية: مش ملبوسة ولا مستخدمة، عليها كل التيكيتات، وفي تغليفها الأصلي.\nبيتم دفع مصاريف الشحن مرة أخرى في حالة الاستبدال أو الاسترجاع.\nطلبات الاسترجاع بتتقدّم من خلال حسابنا على إنستجرام فقط.",
-                     "shippingFee":  90,
-                     "freeShippingAbove":  2000,
+                     "shippingFee":  95,
+                     "freeShippingAbove":  0,
                      "adminPin":  "",
                      "logoUrl":  "images/winstore-logo.png",
                      "instaPayPhone":  "01011977304",
                      "whatsappPhone":  "01132886723",
                      "tiktokUrl":  "https://www.tiktok.com/@winstore.eg?_r=1\u0026_t=ZS-9CMVZGYh9vO",
                      "facebookUrl":  "https://www.facebook.com/share/1FkoyL9Fk2/",
-                     "instagramUrl":  "https://www.instagram.com/winstore.eg?bqrl=MXV4dDMzNGV1NmF5aw=="
+                     "instagramUrl":  "https://www.instagram.com/winstore.eg?bqrl=MXV4dDMzNGV1NmF5aw==",
+                     "shippingFeeCairoGiza":  95,
+                     "shippingFeeOther":  112
                  },
     "collections":  [
                         {
@@ -37,7 +39,7 @@
                             "description":  "Our highest-demand heavyweight streetwear blanks.",
                             "showInTabs":  true,
                             "showInCarousel":  false,
-                            "image":  "images/cat-hoodies.png",
+                            "image":  "images/cat-hoodies.jpg",
                             "sortOrder":  1
                         },
                         {
@@ -57,7 +59,7 @@
                             "description":  "480GSM heavyweight brushed fleece hoodies.",
                             "showInTabs":  true,
                             "showInCarousel":  true,
-                            "image":  "images/cat-hoodies.png",
+                            "image":  "images/cat-hoodies.jpg",
                             "sortOrder":  3
                         },
                         {
@@ -87,7 +89,7 @@
                             "description":  "Blank Season Winter 27 heavyweight fleece capsule.",
                             "showInTabs":  false,
                             "showInCarousel":  false,
-                            "image":  "images/cat-hoodies.png",
+                            "image":  "images/cat-hoodies.jpg",
                             "sortOrder":  8
                         }
                     ],
@@ -98,7 +100,7 @@
                          "name":  "DOUBLE ZIP-UP BOX FIT",
                          "price":  800,
                          "compareAtPrice":  850,
-                         "badge":  "NEW YEAR DROP",
+                         "badge":  "",
                          "stock":  15,
                          "lowStockThreshold":  5,
                          "collections":  [
@@ -118,7 +120,7 @@
                                         {
                                             "name":  "Black",
                                             "hex":  "#000000",
-                                            "image":  "images/variants/prod-23-black.png"
+                                            "image":  "images/variants/prod-23-black.jpg"
                                         },
                                         {
                                             "name":  "Light grey",
@@ -132,10 +134,10 @@
                                         }
                                     ],
                          "images":  [
-                                        "images/variants/prod-23-black.png",
+                                        "images/variants/prod-23-black.jpg",
                                         "images/variants/prod-23-light-grey.png",
                                         "images/variants/prod-23-burgundy.png",
-                                        "images/variants/prod-23-back.png"
+                                        "images/variants/prod-23-back.jpg"
                                     ],
                          "sizeChart":  [
                                            {
@@ -1076,5 +1078,5 @@
                             "createdAt":  "2026-12-01T10:00:00Z"
                         }
                     ],
-    "dataVersion":  16
+    "dataVersion":  17
 }
